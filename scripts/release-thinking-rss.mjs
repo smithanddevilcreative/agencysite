@@ -28,6 +28,7 @@ const existing = JSON.parse(
 );
 const bySlug = new Map(existing.map((article) => [article.slug, article]));
 const now = Date.now();
+const publishedAt = new Date(now).toISOString();
 const seen = new Set();
 let released = 0;
 
@@ -58,9 +59,9 @@ for (const { slug, releaseAt } of schedule.releases) {
   }
 
   const indent = match[1].match(/^[ \\t]*/)[0];
-  source = source.replace(line, '$1\n' + indent + '"publishedAt": "' + releaseAt + '",');
+  source = source.replace(line, '$1\n' + indent + '"publishedAt": "' + publishedAt + '",');
   released++;
-  console.log("RSS release: " + slug + " (" + releaseAt + ")");
+  console.log("RSS release: " + slug + " (" + publishedAt + ")");
 }
 
 if (released > 0) {
