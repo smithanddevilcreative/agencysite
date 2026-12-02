@@ -1,10 +1,10 @@
 name: Release Thinking articles to RSS
 
-# Tuesdays and Thursdays at approximately 09:20 GMT during this release.
+# Check hourly for due releases; the release schedule controls publication dates.
 # The articles already exist on the site; this only adds each to RSS.
 on:
   schedule:
-    - cron: "20 9 * * 2,4"
+    - cron: "20 * * * *"
   workflow_dispatch:
 
 permissions:
