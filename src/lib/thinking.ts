@@ -144,6 +144,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "selling-immersive-experience",
+  "publishedAt": "2026-12-01T09:00:00Z",
   "title": "How do you sell an experience nobody's experienced yet?",
   "seoTitle": "Selling Immersive Experiences | Smith & Devil",
   "description": "What Humbug taught us about giving audiences a compelling reason to book an unfamiliar live experience.",
