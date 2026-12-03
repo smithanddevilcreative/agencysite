@@ -240,6 +240,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "before-architect-designs-venue",
+  "publishedAt": "2026-12-03T22:08:51.497Z",
   "title": "Before anybody draws the floor plan",
   "seoTitle": "Planning a New Leisure Venue: Start With the Commercial Brief | Smith & Devil",
   "description": "The questions worth answering before architects and designers start planning a hospitality or leisure venue.",
