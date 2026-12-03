@@ -202,47 +202,28 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "technology-to-market-customer-proposition",
-  "title": "You've invented the technology. Now what are you selling?",
-  "seoTitle": "Turning Entertainment Technology Into a Product | Smith & Devil",
-  "description": "How to turn entertainment technology into an experience customers understand, want and are willing to pay for.",
-  "eyebrow": "Technology / Commercial strategy",
-  "standfirst": "A clever system can impress a room. The customer still needs a reason to book.",
+  "title": "Getting more out of your investment in play",
+  "seoTitle": "Getting More Out of Your Investment in Play | Smith & Devil",
+  "description": "How purposeful use of technology, venue design and the customer journey can help leisure operators get more from their investment in play equipment.",
+  "eyebrow": "Venue design / Commercial strategy",
+  "standfirst": "From smart darts to interactive shuffleboard, there's some brilliant equipment available to venue operators. But where you put it, who you sell it to and how you package the experience can make a huge difference to what it earns.",
   "heroImage": {
     "src": "/images/work/allstars-sports-bars/omni-darts.jpg",
     "alt": "OMNI auto-scoring darts technology at Allstars Sports Bar",
-    "caption": "Auto-scoring darts makes the game easier to play. Customers are there for the competition and the company.",
+    "caption": "OMNI auto-scoring darts at Allstars Sports Bars: premium equipment for players who value the quality of their game.",
     "href": "/work/allstars-sports-bars"
   },
   "sections": [
     {
       "paragraphs": [
-        "There's something irresistible about a clever piece of entertainment technology. A new way to track players, project a world around them or make a game respond in real time. You can see why the people who build it get excited.",
-        "The trouble starts when the sales pitch sounds like a tour of the engineering department.",
-        "Most customers aren't studying the specifications. They're deciding what to do on Saturday night."
-      ]
-    },
-    {
-      "heading": "What does it let people do?",
-      "paragraphs": [
-        "Take auto-scoring darts. The cameras and software are impressive, but you don't round up six mates because you're desperate to see a tracking algorithm in action.",
-        "You want a good game, a bit of competition and an evening that's easy to organise. The technology makes that experience possible and, ideally, makes it better.",
-        "That's the difference between demonstrating a system and having something people want to buy."
-      ]
-    },
-    {
-      "heading": "There's a product to work out",
-      "paragraphs": [
-        "A technology might suit a quick game in a bar, a longer ticketed experience, a family attraction or a corporate event. Each comes with different expectations.",
-        "How many people play together? How long should a session last? What does someone pay for? Is the game still enjoyable if half the group has never tried anything like it? What happens if they want another go?",
-        "Those answers affect the space, staffing, booking setup and commercial model. It's better to find the awkward bits while you're still shaping the offer than after you've ordered the fit-out."
-      ]
-    },
-    {
-      "heading": "Give the technology a customer-facing idea",
-      "paragraphs": [
-        "Once the format is clear, you can build a story around the experience, decide who it's for and give it a recognisable identity. The website and campaign can then talk about the fun people will have, with the technology doing its job in the background.",
-        "Of course, technical performance and the numbers still have to stack up. A brilliant headline won't fix a game that regularly breaks or a venue that can't serve enough customers.",
-        "Our role is to connect the invention to a proposition someone can understand, a place they'll want to visit and a credible plan for taking it to market."
+        "When designing a venue, we need to think carefully about the role technology plays in the customer experience. Investing in the latest equipment is all well and good, but what are we trying to achieve with it?",
+        "Take darts, for example. An OMNI auto-scoring system can be a fantastic investment for a venue looking to attract serious darts players. But the quality of the equipment should be reflected in the quality of the environment around it. These customers understand what they're playing on, appreciate the investment and have a reason to choose your venue over another.",
+        "An interactive darts experience might serve a very different purpose. The technology makes the game accessible to people who've never picked up a dart before. Suddenly, you're selling to families, work parties and groups of friends looking for something to do on a Friday night.",
+        "Two similar activities, with potentially very different customers and commercial opportunities.",
+        "This is where venue design, customer experience and marketing need to work together. From the way an activity is presented on a website to the booking process, the signage, the layout of the space and the way staff introduce the game, every decision influences how customers understand and value the experience.",
+        "There are some interesting questions to consider when specifying new equipment. Who are we buying it for? Does it give existing customers a better experience or attract an entirely new audience? How much space should we dedicate to it? And how are we going to sell it?",
+        "Ideally, these conversations happen long before the equipment is ordered.",
+        "It's one of the reasons we believe creative strategy has such an important role to play in venue design. Understanding the customer and the commercial ambition behind an investment helps us make better decisions about the space, the experience and ultimately how we take it to market."
       ]
     }
   ],
