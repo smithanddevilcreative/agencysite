@@ -433,6 +433,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "experience-economy-customer-value",
+  "publishedAt": "2026-12-08T15:32:27.881Z",
   "title": "What are people really buying?",
   "seoTitle": "What Customers Really Buy in the Experience Economy | Smith & Devil",
   "description": "A look at how occasions and customer motivations influence the design and marketing of hospitality and leisure experiences.",
