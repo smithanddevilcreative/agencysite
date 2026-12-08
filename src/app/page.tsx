@@ -113,8 +113,14 @@ export default function HomePage() {
         <div style={{ maxWidth: "var(--container)", margin: "0 auto" }}>
           <p style={{ textTransform: "uppercase", letterSpacing: ".16em", fontSize: 12, marginBottom: 24 }}>Value Proposition &amp; Brand Strategy</p>
           <h2 id="ctm-home-title" style={{ fontFamily: "var(--font-serif)", fontWeight: 400, fontSize: "clamp(42px, 6vw, 88px)", maxWidth: "13ch", lineHeight: 1.05 }}>You’ve got the idea. Let’s make it a business.</h2>
-          <p style={{ fontSize: "clamp(16px, 2vw, 23px)", maxWidth: 690, marginTop: 30, lineHeight: 1.5 }}>We develop propositions, brands and launch strategies for immersive experiences, entertainment technologies, licensed IP and new leisure venues.</p>
+          <p style={{ fontSize: "clamp(16px, 2vw, 23px)", maxWidth: 690, marginTop: 30, lineHeight: 1.5 }}>As a creative agency for the experience economy, we develop propositions, brands and launch strategies for immersive experiences, entertainment technologies, licensed IP and new leisure venues.</p>
           <Link href="/services/value-proposition-brand-strategy" style={{ marginTop: 30, display: "inline-block", color: "#fff", fontSize: 13, textDecoration: "underline", textUnderlineOffset: 7 }}>Explore Value Proposition &amp; Brand Strategy →</Link>
+          <nav aria-label="Related creative services" style={{ display: "flex", flexWrap: "wrap", gap: "16px 28px", marginTop: 24, fontSize: 13 }}>
+            <Link href="/services/brand-strategy-design" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Leisure &amp; entertainment branding</Link>
+            <Link href="/services/venue-experience-design" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Venue &amp; experience design</Link>
+            <Link href="/services/themed-experiences" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Themed experience design</Link>
+            <Link href="/services" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>All creative services</Link>
+          </nav>
         </div>
       </section>
 
