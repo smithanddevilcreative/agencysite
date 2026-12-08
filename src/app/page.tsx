@@ -4,9 +4,9 @@ import { HomeHero } from "@/components/HomeHero";
 import { CTASection } from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: { absolute: "Smith & Devil — Win hearts & markets" },
+  title: { absolute: "Creative Agency for the Experience Economy | Smith & Devil" },
   description:
-    "Smith & Devil is a creative strategy and design studio for the experience economy. We partner with brands and businesses that are as ambitious as we are. Winning hearts and markets with solid strategy and powerful creative.",
+    "Creative agency for the experience economy. Smith & Devil specialises in brand strategy, venue design and themed experiences for leisure, hospitality and attractions.",
   alternates: { canonical: "/" },
 };
 
