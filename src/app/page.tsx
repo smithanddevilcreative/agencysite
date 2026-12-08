@@ -119,6 +119,7 @@ export default function HomePage() {
             <Link href="/services/brand-strategy-design" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Leisure &amp; entertainment branding</Link>
             <Link href="/services/venue-experience-design" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Venue &amp; experience design</Link>
             <Link href="/services/themed-experiences" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Themed experience design</Link>
+            <Link href="/services/mini-golf" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>Mini golf design &amp; build</Link>
             <Link href="/services" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 5 }}>All creative services</Link>
           </nav>
         </div>
