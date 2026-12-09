@@ -125,3 +125,9 @@
   to = "/services/venue-experience-design/"
   status = 301
   force = true
+
+# Email signature images: keep them out of search results.
+[[headers]]
+  for = "/email/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noimageindex"
