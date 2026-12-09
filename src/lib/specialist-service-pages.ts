@@ -97,7 +97,7 @@ export const crmPage: ServicePageData = {
   description: "CRM strategy, email campaigns and automation for hospitality, leisure venues and attractions. Reactivate dormant guests and drive repeat bookings.",
   kicker: "CRM & Email Marketing",
   heroTitle: "Turn your customer database into more bookings.",
-  standfirst: "Give people a reason to come back. We help hospitality, leisure and attraction operators turn the data they already hold into timely campaigns that fill sessions, sell tickets and bring customers back.",
+  standfirst: "We help hospitality, leisure and attraction operators turn the data they already hold into timely campaigns that fill sessions, sell tickets and bring customers back.",
   actions: [
     { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Talk CRM with us" },
     { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "See what we did for Draughts" },
@@ -123,7 +123,7 @@ export const crmPage: ServicePageData = {
   ],
   argument: {
     label: "The commercial opportunity",
-    title: "Give them a reason to come back.",
+    title: "Fill quieter sessions.",
     paragraphs: [
       "Start with the occasion. A birthday coming up, a fixture worth booking for, a reason to get the old group back together. A well-timed message can turn each one into a visit.",
       "We bring the audience data, campaign idea, email design and booking journey together. Then we look at what people book and spend wherever the data lets us connect the two.",
