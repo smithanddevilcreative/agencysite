@@ -123,10 +123,10 @@ export const crmPage: ServicePageData = {
   ],
   argument: {
     label: "The commercial opportunity",
-    title: "Give them a reason to come back.",
+    title: "How first-time guests become regulars.",
     paragraphs: [
-      "Start with the occasion. A birthday coming up, a fixture worth booking for, a reason to get the old group back together. A well-timed message can turn each one into a visit.",
-      "We bring the audience data, campaign idea, email design and booking journey together. Then we look at what people book and spend wherever the data lets us connect the two.",
+      "Getting a subscriber to make their first booking is a different job from getting a first-time guest back for a second visit. And a regular who books every month can go quiet long before you’d notice a change in overall sales.",
+      "We use booking history to build campaigns for each stage. Welcome emails help turn sign-ups into bookings. A follow-up after the first visit helps turn it into a second. Regulars get early access to events they’re likely to book, and guests who fall out of their usual pattern get a win-back campaign. We look at who books, how often they come back and what they spend wherever the data allows.",
     ],
   },
   capabilities: {
