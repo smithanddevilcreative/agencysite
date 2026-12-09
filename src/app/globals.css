@@ -5199,6 +5199,14 @@ input[type="submit"]{
   margin-inline: auto;
 }
 
+.sd-crm-service .service-module__T4otXW__heroMedia > img[src="/images/work/draughts/draughts-lead.jpg"] {
+  aspect-ratio: auto 1600 / 1080;
+}
+
+.sd-crm-service .service-module__T4otXW__caseMedia > img[src="/images/work/draughts/reactivation-clean-desktop.png"] {
+  aspect-ratio: auto 535 / 1600;
+}
+
 .sd-crm-service .sd-service-project-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
