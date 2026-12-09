@@ -15,8 +15,10 @@ export const serviceLinks = [
   ["Value Proposition & Brand Strategy", "/services/value-proposition-brand-strategy"],
   ["Brand Strategy & Design", "/services/brand-strategy-design"],
   ["Campaigns & Content", "/services/campaigns-content"],
+  ["CRM & Email Marketing", "/services/crm-email-marketing"],
   ["Digital & Web", "/services/digital-web"],
   ["Venue & Experience Design", "/services/venue-experience-design"],
+  ["Wayfinding & Creative Signage", "/services/wayfinding-signage"],
   ["Mini Golf Design & Build", "/services/mini-golf"],
   ["Themed Experiences", "/services/themed-experiences"],
 ] as const;

@@ -6,6 +6,19 @@ import { EnquiryForm, BookCallLink } from "@/components/EnquiryForm";
 import type { ServicePageData } from "@/lib/service-pages";
 import { serviceLinks } from "@/lib/site-data";
 
+const projectHeadings: Record<string, string> = {
+  "mini-golf": "Explore our mini golf projects",
+  "brand-strategy-design": "Explore our hospitality and attraction brands",
+  "campaigns-content": "Explore our campaigns and content",
+  "wayfinding-signage": "Creative signage in the venue",
+  "crm-email-marketing": "CRM in practice",
+};
+
+const relatedService: Record<string, { href: string; label: string }> = {
+  "venue-experience-design": { href: "/services/wayfinding-signage/", label: "Explore wayfinding and creative signage" },
+  "campaigns-content": { href: "/services/crm-email-marketing/", label: "Explore CRM and email marketing" },
+};
+
 const c = {
   main: "service-module__T4otXW__main",
   hero: "service-module__T4otXW__hero",
@@ -53,6 +66,7 @@ const c = {
 };
 
 export function ServiceDetailPage({ data }: { data: ServicePageData }) {
+  const specialistLink = relatedService[data.slug];
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -60,7 +74,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
         "@type": "Service",
         name: data.kicker,
         description: data.description,
-        url: `https://smithanddevil.com/services/${data.slug}`,
+        url: `https://smithanddevil.com/services/${data.slug}/`,
         provider: { "@type": "Organization", name: "Smith & Devil" },
       },
       {
@@ -76,7 +90,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
             "@type": "ListItem",
             position: 2,
             name: data.kicker,
-            item: `https://smithanddevil.com/services/${data.slug}`,
+            item: `https://smithanddevil.com/services/${data.slug}/`,
           },
         ],
       },
@@ -173,7 +187,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
       {data.featuredProjects && (
         <section className={proofStyles.section} id={`${data.slug}-projects`} aria-labelledby={`${data.slug}-projects-title`}>
           <div className={c.inner}>
-            <h2 className={proofStyles.heading} id={`${data.slug}-projects-title`}>{data.slug === "mini-golf" ? "Explore our mini golf projects" : data.slug === "brand-strategy-design" ? "Explore our hospitality and attraction brands" : data.slug === "campaigns-content" ? "Explore our campaigns and content" : "Explore our venue and experience projects"}</h2>
+            <h2 className={proofStyles.heading} id={`${data.slug}-projects-title`}>{projectHeadings[data.slug] ?? "Explore our venue and experience projects"}</h2>
             <div className={proofStyles.grid}>
               {data.featuredProjects.map((project) => (
                 <Link className={proofStyles.card} href={project.href} key={project.href}>
@@ -257,6 +271,11 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
               </div>
             ))}
           </div>
+          {specialistLink && (
+            <Link className={c.textLink} href={specialistLink.href}>
+              {specialistLink.label} <span aria-hidden="true">→</span>
+            </Link>
+          )}
         </div>
       </section>
 

@@ -5,20 +5,29 @@ import type { ProjectPageData } from "@/lib/project-pages";
 
 const relatedServices: Record<string, { label: string; href: string }[]> = {
   "humbug": [
-    { label: "Brand Strategy & Design", href: "/services/brand-strategy-design" },
+    { label: "Branding for Hospitality & Visitor Attractions", href: "/services/brand-strategy-design/" },
     { label: "Campaigns & Content", href: "/services/campaigns-content" },
   ],
   "pop-playrooms": [
-    { label: "Brand Strategy & Design", href: "/services/brand-strategy-design" },
+    { label: "Branding for Hospitality & Visitor Attractions", href: "/services/brand-strategy-design/" },
     { label: "Venue & Experience Design", href: "/services/venue-experience-design" },
+    { label: "Wayfinding & Creative Signage", href: "/services/wayfinding-signage/" },
     { label: "Mini Golf Design & Build", href: "/services/mini-golf" },
     { label: "Themed Experiences", href: "/services/themed-experiences" },
   ],
   "mighty-adventures": [
-    { label: "Brand Strategy & Design", href: "/services/brand-strategy-design" },
+    { label: "Branding for Hospitality & Visitor Attractions", href: "/services/brand-strategy-design/" },
+    { label: "Wayfinding & Creative Signage", href: "/services/wayfinding-signage/" },
     { label: "Digital & Web", href: "/services/digital-web" },
     { label: "Mini Golf Design & Build", href: "/services/mini-golf" },
     { label: "Themed Experiences", href: "/services/themed-experiences" },
+  ],
+  "draughts": [
+    { label: "CRM & Email Marketing", href: "/services/crm-email-marketing/" },
+  ],
+  "allstars-sports-bars": [
+    { label: "CRM & Email Marketing", href: "/services/crm-email-marketing/" },
+    { label: "Digital & Web", href: "/services/digital-web" },
   ],
   "levels": [
     { label: "Venue & Experience Design", href: "/services/venue-experience-design" },

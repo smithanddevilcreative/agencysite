@@ -29,6 +29,12 @@ const services = [
     image: "/images/work/pop-golf/popgolf-boxpark.jpg",
   },
   {
+    title: "CRM & Email Marketing",
+    slug: "crm-email-marketing",
+    desc: "Turn your customer database into more bookings with relevant email campaigns, segmented audiences and automated customer journeys.",
+    image: "/images/work/draughts/draughts-lead.jpg",
+  },
+  {
     title: "Digital & Web",
     slug: "digital-web",
     desc: "We design and build websites that help people understand the offer, find the right experience and take the next step. Clear strategy, distinctive design and less friction between interest and action.",
@@ -39,6 +45,12 @@ const services = [
     slug: "venue-experience-design",
     desc: "From complete hospitality and leisure venues to individual guest experiences within attractions, we design branded environments, signage, wayfinding and places people want to explore.",
     image: "/images/work/pop-playrooms/10.webp",
+  },
+  {
+    title: "Wayfinding & Creative Signage",
+    slug: "wayfinding-signage",
+    desc: "Help guests find their way and give your venue more character with clear signs, branded graphics and a better journey through the space.",
+    image: "/images/work/mighty-adventures/signage-kids.jpg",
   },
   {
     title: "Mini Golf Design & Build",

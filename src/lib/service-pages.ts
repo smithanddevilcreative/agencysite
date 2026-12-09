@@ -1,3 +1,5 @@
+import { crmPage, wayfindingPage } from "./specialist-service-pages";
+
 export type ServicePageData = 
 {
   slug: string;
@@ -29,6 +31,8 @@ export type ServicePageData =
 }
 
 export const servicePages: Record<string, ServicePageData> = {
+  [wayfindingPage.slug]: wayfindingPage,
+  [crmPage.slug]: crmPage,
   "value-proposition-brand-strategy": {
     "slug": "value-proposition-brand-strategy",
     "title": "Value Proposition & Brand Strategy | Smith & Devil",
@@ -233,7 +237,7 @@ export const servicePages: Record<string, ServicePageData> = {
   },
   "brand-strategy-design": {
     "slug": "brand-strategy-design",
-    "title": "Brand Strategy & Design Agency | Smith & Devil",
+    "title": "Branding for Hospitality & Visitor Attractions | Smith & Devil",
     "description": "Brand strategy, naming, identity and messaging for hospitality, leisure, entertainment and experience-led businesses.",
     "kicker": "Brand Strategy & Design",
     "heroTitle": "Branding for hospitality, attractions and competitive socialising.",
