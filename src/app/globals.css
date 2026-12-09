@@ -5171,3 +5171,44 @@ input[type="submit"]{
     line-height:1.5;
   }
 }
+
+/* Preserve the full Draughts email artwork on the CRM service page. */
+.sd-crm-service .service-module__T4otXW__heroMedia,
+.sd-crm-service .service-module__T4otXW__caseMedia {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+}
+
+.sd-crm-service .service-module__T4otXW__heroMedia > img,
+.sd-crm-service .service-module__T4otXW__caseMedia > img {
+  position: static !important;
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+.sd-crm-service .service-module__T4otXW__caseMedia {
+  padding: clamp(16px, 3vw, 36px);
+}
+
+.sd-crm-service .service-module__T4otXW__caseMedia > img {
+  max-width: 300px;
+  margin-inline: auto;
+}
+
+.sd-crm-service .sd-service-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sd-crm-service .sd-service-project-grid > :first-child .sd-service-project-media img {
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .sd-crm-service .sd-service-project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -106,7 +106,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
   };
 
   return (
-    <main className={c.main}>
+    <main className={`${c.main}${data.slug === "crm-email-marketing" ? " sd-crm-service" : ""}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
       <section className={c.hero}>
@@ -188,10 +188,10 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
         <section className={proofStyles.section} id={`${data.slug}-projects`} aria-labelledby={`${data.slug}-projects-title`}>
           <div className={c.inner}>
             <h2 className={proofStyles.heading} id={`${data.slug}-projects-title`}>{projectHeadings[data.slug] ?? "Explore our venue and experience projects"}</h2>
-            <div className={proofStyles.grid}>
+            <div className={`${proofStyles.grid} sd-service-project-grid`}>
               {data.featuredProjects.map((project) => (
                 <Link className={proofStyles.card} href={project.href} key={project.href}>
-                  <div className={proofStyles.media}>
+                  <div className={`${proofStyles.media} sd-service-project-media`}>
                     <img src={project.image.src} alt={project.image.alt} width="900" height="600" loading="lazy" />
                   </div>
                   <h3 className={proofStyles.title}>{project.title}</h3>
