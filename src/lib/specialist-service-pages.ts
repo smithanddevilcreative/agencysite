@@ -123,7 +123,7 @@ export const crmPage: ServicePageData = {
   ],
   argument: {
     label: "The commercial opportunity",
-    title: "Fill quieter sessions.",
+    title: "",
     paragraphs: [
       "Start with the occasion. A birthday coming up, a fixture worth booking for, a reason to get the old group back together. A well-timed message can turn each one into a visit.",
       "We bring the audience data, campaign idea, email design and booking journey together. Then we look at what people book and spend wherever the data lets us connect the two.",
