@@ -208,7 +208,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
         <div className={`${c.inner} ${c.argumentGrid}`}>
           <div className="Reveal-module__U2Tp6W__base">
             <p className={c.sectionLabel}>{data.argument.label}</p>
-            {data.argument.title && <h2 className={c.displayHeading}>{data.argument.title}</h2>}
+            <h2 className={c.displayHeading}>{data.argument.title}</h2>
           </div>
           <div className={`Reveal-module__U2Tp6W__base ${c.copyColumn}`}>
             {data.argument.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
