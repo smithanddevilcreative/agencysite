@@ -9,6 +9,31 @@
   text-transform: none;
 }
 
+.miniGolf :global(.EnquiryForm-module__ZxCRSG__formGrid) {
+  align-items: start;
+}
+
+.form.miniGolf :global(.EnquiryForm-module__ZxCRSG__field) > :is(input, select) {
+  box-sizing: border-box;
+  height: 48px;
+}
+
+.miniGolf :global(.EnquiryForm-module__ZxCRSG__field) > select {
+  appearance: auto;
+  background: var(--sd-bg);
+  border: 0;
+  border-radius: 8px;
+  color: var(--sd-ink);
+  color-scheme: light;
+  font: 15px/1.4 var(--font-sans);
+  padding: 12px 14px;
+}
+
+.miniGolf :global(.EnquiryForm-module__ZxCRSG__field) > select:focus-visible {
+  outline: 2px solid var(--sd-bg);
+  outline-offset: 3px;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;

@@ -84,7 +84,7 @@ export function EnquiryForm({ service = "General" }: { service?: string }) {
 
   return (
     <form
-      className={`EnquiryForm-module__ZxCRSG__form ${styles.form}`}
+      className={`EnquiryForm-module__ZxCRSG__form ${styles.form}${isMiniGolf ? ` ${styles.miniGolf}` : ""}`}
       name="project-enquiry"
       data-netlify="true"
       data-netlify-honeypot="bot-field"
@@ -112,12 +112,12 @@ export function EnquiryForm({ service = "General" }: { service?: string }) {
           <span>Email</span>
           <input type="email" required autoComplete="email" name="email" />
         </label>
-        <label className="EnquiryForm-module__ZxCRSG__field">
+        <label className={`EnquiryForm-module__ZxCRSG__field${isMiniGolf ? " EnquiryForm-module__ZxCRSG__fieldWide" : ""}`}>
           <span>Organisation</span>
           <input type="text" autoComplete="organization" name="organisation" />
         </label>
         <label className="EnquiryForm-module__ZxCRSG__field">
-          <span>What stage is your project at?</span>
+          <span>{isMiniGolf ? "Project stage" : "What stage is your project at?"}</span>
           <select name="project_stage" defaultValue="">
             <option value="" disabled>Choose a stage</option>
             <option>Exploring an idea</option>
@@ -130,7 +130,7 @@ export function EnquiryForm({ service = "General" }: { service?: string }) {
           </select>
         </label>
         <label className="EnquiryForm-module__ZxCRSG__field">
-          <span>What budget do you have in mind for our help?</span>
+          <span>{isMiniGolf ? "Estimated budget" : "What budget do you have in mind for our help?"}</span>
           <select name="project_investment" defaultValue="" aria-describedby="enquiry-budget-note">
             <option value="" disabled>Choose a budget</option>
             <option>Still working this out</option>
@@ -140,12 +140,14 @@ export function EnquiryForm({ service = "General" }: { service?: string }) {
             <option>£50,000–£100,000</option>
             <option>£100,000+</option>
           </select>
-          <small id="enquiry-budget-note">An estimate is fine. This helps us suggest the right approach.</small>
+          <small id="enquiry-budget-note">
+            {isMiniGolf ? "An estimate is fine." : "An estimate is fine. This helps us suggest the right approach."}
+          </small>
         </label>
         {isMiniGolf ? (
           <>
             <label className="EnquiryForm-module__ZxCRSG__field">
-              <span>How many holes are you considering?</span>
+              <span>Number of holes</span>
               <select name="course_holes" defaultValue="">
                 <option value="">Not decided yet</option>
                 <option>9 holes</option>
@@ -154,7 +156,7 @@ export function EnquiryForm({ service = "General" }: { service?: string }) {
               </select>
             </label>
             <label className="EnquiryForm-module__ZxCRSG__field">
-              <span>Where is the proposed course?</span>
+              <span>Course location</span>
               <input type="text" name="project_location" placeholder="Town, region or country" />
             </label>
           </>
