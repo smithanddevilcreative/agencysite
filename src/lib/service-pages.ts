@@ -1029,7 +1029,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "description": "Premium mini golf course design and build in the UK and internationally. Explore our work for Levels Prague, Pop Playrooms and Mighty Adventures.",
     "kicker": "Mini Golf Design & Build",
     "heroTitle": "Mini Golf Design & Build",
-    "standfirst": "Mini golf is a proven attraction. We make it something people want to photograph, remember and play again. We design and build imaginative courses that bring character to a venue. From the themes and visual details to the game itself, we create golf that adds to the atmosphere, complements the wider experience and gives people another reason to come back.",
+    "standfirst": "We design and build premium themed mini golf courses that tell a story through play. One puts you on the set of a music video. Another takes you through a fairground, complete with a carousel horse. The scenery makes for good photos, and the holes are designed to be as much fun on the second round as the first.",
     "actions": [
       {
         "className": "service-module__T4otXW__primaryAction",
