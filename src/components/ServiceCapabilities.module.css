@@ -1,0 +1,35 @@
+.section .grid > .item {
+  grid-template-columns: minmax(0, 1fr) !important;
+  align-content: start;
+  gap: 8px !important;
+  min-height: 0 !important;
+}
+
+.section .grid > .item p {
+  grid-column: 1 !important;
+  max-width: 56ch;
+}
+
+.section .rows {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+.section .rows > .item {
+  border-left: 0 !important;
+  padding-inline: 0 !important;
+}
+
+.section .rows > .item:not(:last-child) {
+  border-bottom: 0;
+}
+
+@media (min-width: 901px) {
+  .section .rows > .item {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) !important;
+    gap: 24px !important;
+  }
+
+  .section .rows > .item p {
+    grid-column: 2 !important;
+  }
+}

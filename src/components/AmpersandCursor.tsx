@@ -110,7 +110,7 @@ export function AmpersandCursor() {
 
   return (
     <div ref={cursorRef} className="sd-cursor" data-state="arrow" data-tone="dark" data-surface="normal" aria-hidden="true">
-      <span className="sd-cursor-arrow">↗</span>
+      <span className="sd-cursor-arrow">{"\u2197\uFE0E"}</span>
       <span className="sd-cursor-amp">&</span>
       <span className="sd-cursor-view">VIEW</span>
     </div>

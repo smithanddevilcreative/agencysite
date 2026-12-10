@@ -1,6 +1,7 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import proofStyles from "./ServiceProjectProof.module.css";
+import capabilityStyles from "./ServiceCapabilities.module.css";
 import {VenueHeroSlideshow} from "./VenueHeroSlideshow";
 import { EnquiryForm, BookCallLink } from "@/components/EnquiryForm";
 import type { ServicePageData } from "@/lib/service-pages";
@@ -40,7 +41,6 @@ const c = {
   sectionHead: "service-module__T4otXW__sectionHead",
   capabilityGrid: "service-module__T4otXW__capabilityGrid",
   capability: "service-module__T4otXW__capability",
-  number: "service-module__T4otXW__number",
   process: "service-module__T4otXW__process",
   processList: "service-module__T4otXW__processList",
   processItem: "service-module__T4otXW__processItem",
@@ -256,16 +256,15 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
         </section>
       )}
 
-      <section className={c.capabilities}>
+      <section className={`${c.capabilities} ${capabilityStyles.section}`}>
         <div className={c.inner}>
           <div className={`Reveal-module__U2Tp6W__base ${c.sectionHead}`}>
             <p className={c.sectionLabel}>{data.capabilities.label}</p>
             <h2 className={c.displayHeading}>{data.capabilities.title}</h2>
           </div>
-          <div className={c.capabilityGrid} data-layout={data.slug === "campaigns-content" ? "rows" : undefined}>
+          <div className={`${c.capabilityGrid} ${capabilityStyles.grid}${data.slug === "campaigns-content" ? ` ${capabilityStyles.rows}` : ""}`}>
             {data.capabilities.items.map((item) => (
-              <div className={`Reveal-module__U2Tp6W__base ${c.capability}`} key={item.number}>
-                <span className={c.number}>{item.number}</span>
+              <div className={`Reveal-module__U2Tp6W__base ${c.capability} ${capabilityStyles.item}`} key={item.number}>
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
               </div>
