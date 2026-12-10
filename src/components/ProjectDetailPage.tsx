@@ -153,6 +153,11 @@ export function ProjectDetailPage({ project }: { project: ProjectPageData }) {
             {project.paragraphs.map((paragraph, index) => (
               <p className={c.paragraph} key={index}>{paragraph}</p>
             ))}
+            {project.slug === "wonderball-mini-golf" && (
+              <p className={c.paragraph}>
+                Explore our <Link href="/services/mini-golf/">mini golf course design and build service</Link>.
+              </p>
+            )}
             {project.bodyHtml ? <div dangerouslySetInnerHTML={{ __html: project.bodyHtml }} /> : null}
             {project.quote ? (
               <blockquote className={c.quote}>

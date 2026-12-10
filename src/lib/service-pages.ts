@@ -1056,6 +1056,26 @@ export const servicePages: Record<string, ServicePageData> = {
         "We consider how people move through the course, how groups interact and where the golf fits alongside the bar, food and other attractions. Good design makes all of those things work together."
       ]
     },
+    "comparison": {
+      "label": "For venue operators",
+      "title": "Indoor mini golf design & build",
+      "intro": "An indoor course has to fit the building, the number of people you want to put through it and the rest of the venue. We design bespoke commercial courses and manage the build with specialist fabricators and installers.",
+      "items": [
+        {
+          "title": "Make the floor plan work",
+          "body": "We work around columns, ceiling heights, existing services and access routes. That helps determine how many holes the space can take, where groups start and finish, and how the course sits alongside the bar and other activities."
+        },
+        {
+          "title": "Keep groups moving",
+          "body": "We plan the order and difficulty of the holes, with room for groups to wait and watch. At Pop Playrooms, we made each hole feel like a pop video set, giving players something to do and photograph between shots."
+        },
+        {
+          "title": "Build it for daily use",
+          "body": "We develop the course and theming through to construction-ready drawings, then coordinate fabrication and installation. We consider how staff will clean, maintain and reset the course while it is still on the drawing board."
+        }
+      ],
+      "closing": "At Levels Prague, the 18-hole indoor course recorded 13,000 rounds in its first three months."
+    },
     "capabilities": {
       "label": "What we do",
       "title": "From idea to install.",
