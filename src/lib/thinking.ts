@@ -202,6 +202,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "technology-to-market-customer-proposition",
+  "publishedAt": "2026-12-10T22:51:57.870Z",
   "title": "Getting more out of your investment in play",
   "seoTitle": "Getting More Out of Your Investment in Play | Smith & Devil",
   "description": "How purposeful use of technology, venue design and the customer journey can help leisure operators get more from their investment in play equipment.",
