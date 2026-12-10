@@ -242,7 +242,7 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
           <div className={`${c.inner} ${c.fitGrid}`}>
             <div>
               <p className={c.sectionLabel}>Project investment</p>
-              <h2 className={c.displayHeading} id="mini-golf-investment">Plan the investment before the course.</h2>
+              <h2 className={c.displayHeading} id="mini-golf-investment">Planning your investment</h2>
             </div>
             <div className={c.copyColumn}>
               <p><strong>9-hole course design — from £40,000.</strong></p>
