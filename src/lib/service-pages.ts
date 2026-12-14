@@ -810,11 +810,11 @@ export const servicePages: Record<string, ServicePageData> = {
   },
   "venue-experience-design": {
     "slug": "venue-experience-design",
-    "title": "Venue & Experience Design for Hospitality & Attractions | Smith & Devil",
-    "description": "Venue and experience design for hospitality, leisure and attractions. Interior creative direction, branded environments, signage, wayfinding and guest experiences.",
+    "title": "Leisure & Visitor Attraction Venue Designers | Smith & Devil",
+    "description": "Concepts, interiors and guest journeys for leisure venues and visitor attractions. See our work for Pop Playrooms in Wembley and Kingston.",
     "kicker": "Venue & Experience Design",
-    "heroTitle": "Brand-rich environments designed around your customers.",
-    "standfirst": "We design branded environments for hospitality, themed entertainment, visitor attractions, competitive socialising and retail. We connect your brand and customer proposition to interiors, signage, wayfinding and the moments customers remember.",
+    "heroTitle": "Venue design for leisure and visitor attractions.",
+    "standfirst": "We develop venue concepts, design interiors and plan how guests move through the space, from arrival to the main attraction. For Pop Playrooms, we designed a music-led venue concept across Wembley and Kingston upon Thames.",
     "actions": [
       {
         "className": "service-module__T4otXW__primaryAction",

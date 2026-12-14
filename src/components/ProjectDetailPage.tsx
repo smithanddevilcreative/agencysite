@@ -10,7 +10,7 @@ const relatedServices: Record<string, { label: string; href: string }[]> = {
   ],
   "pop-playrooms": [
     { label: "Branding for Hospitality & Visitor Attractions", href: "/services/brand-strategy-design/" },
-    { label: "Venue & Experience Design", href: "/services/venue-experience-design" },
+    { label: "Venue design for leisure and attractions", href: "/services/venue-experience-design/" },
     { label: "Wayfinding & Creative Signage", href: "/services/wayfinding-signage/" },
     { label: "Mini Golf Design & Build", href: "/services/mini-golf" },
     { label: "Themed Experiences", href: "/services/themed-experiences" },
@@ -30,7 +30,7 @@ const relatedServices: Record<string, { label: string; href: string }[]> = {
     { label: "Digital & Web", href: "/services/digital-web" },
   ],
   "levels": [
-    { label: "Venue & Experience Design", href: "/services/venue-experience-design" },
+    { label: "Venue design for leisure and attractions", href: "/services/venue-experience-design/" },
     { label: "Mini Golf Design & Build", href: "/services/mini-golf" },
     { label: "Themed Experiences", href: "/services/themed-experiences" },
   ],
@@ -46,7 +46,7 @@ const relatedServices: Record<string, { label: string; href: string }[]> = {
     { label: "Digital & Web", href: "/services/digital-web" },
   ],
   "fortune-favours": [
-    { label: "Venue & Experience Design", href: "/services/venue-experience-design" },
+    { label: "Venue design for leisure and attractions", href: "/services/venue-experience-design/" },
     { label: "Brand Strategy & Design", href: "/services/brand-strategy-design" },
     { label: "Themed Experiences", href: "/services/themed-experiences" },
   ],
