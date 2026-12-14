@@ -814,7 +814,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "description": "Concepts, interiors and guest journeys for leisure venues and visitor attractions. See our work for Pop Playrooms in Wembley and Kingston.",
     "kicker": "Venue & Experience Design",
     "heroTitle": "Venue design for leisure and visitor attractions.",
-    "standfirst": "We develop venue concepts, design interiors and plan how guests move through the space, from arrival to the main attraction.",
+    "standfirst": "We design venues with a point of view. The brand shapes the layout, the interiors and how guests use the space, so even a familiar format can feel like somewhere you’ve never been before.",
     "actions": [
       {
         "className": "service-module__T4otXW__primaryAction",
