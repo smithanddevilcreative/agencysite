@@ -811,10 +811,10 @@ export const servicePages: Record<string, ServicePageData> = {
   "venue-experience-design": {
     "slug": "venue-experience-design",
     "title": "Leisure & Visitor Attraction Venue Designers | Smith & Devil",
-    "description": "Concepts, interiors and guest journeys for leisure venues and visitor attractions. See our work for Pop Playrooms in Wembley and Kingston.",
+    "description": "We take familiar leisure formats and give them a world of their own. The story starts at the door. It shapes the interiors, sets the mood at the bar and changes the way guests play and explore.",
     "kicker": "Venue & Experience Design",
     "heroTitle": "Venue design for leisure and visitor attractions.",
-    "standfirst": "We design venues with a point of view. The brand shapes the layout, the interiors and how guests use the space, so even a familiar format can feel like somewhere you’ve never been before.",
+    "standfirst": "We take familiar leisure formats and give them a world of their own. The story starts at the door. It shapes the interiors, sets the mood at the bar and changes the way guests play and explore.",
     "actions": [
       {
         "className": "service-module__T4otXW__primaryAction",
