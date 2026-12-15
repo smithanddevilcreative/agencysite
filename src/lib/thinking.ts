@@ -498,6 +498,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "branding-new-hospitality-concept",
+  "publishedAt": "2026-12-15T13:58:46.458Z",
   "title": "Building a brand for a new hospitality venue",
   "seoTitle": "Building a Brand for a New Hospitality Venue | Smith & Devil",
   "description": "How to turn a hospitality venue concept into a recognisable brand across interiors, identity, digital and marketing.",
