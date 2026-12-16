@@ -143,9 +143,9 @@ export const crmPage: ServicePageData = {
     label: "Campaign creative",
     title: "Building brand preference through email",
     items: [
-      { number: "1", title: "A reason to choose your venue", body: "When several venues offer the same activity, the appeal of spending time at yours matters. Campaign ideas built around what guests value most about your venue give you something distinctive to sell at full price." },
-      { number: "2", title: "A recognisable creative style", body: "Art direction, photography and tone of voice give your emails the character of the venue itself. Even when someone has no immediate plans to book, each campaign can make your brand easier to recall when they do." },
-      { number: "3", title: "Integrated campaigns", body: "An idea developed for a launch or a seasonal campaign can work across advertising, email and the venue itself. Email gives you room to expand on the promise of an ad, explain what’s included and take interested guests straight to the relevant booking page." },
+      { number: "1", title: "Destination appeal", body: "The strongest campaigns make the destination itself a draw. Bringing its character, atmosphere and experiences together gives people a reason to choose you, even when they can find the same activity closer to home." },
+      { number: "2", title: "A recognisable creative style", body: "Consistent art direction, photography and tone of voice make your campaigns recognisable. Each email builds familiarity with your brand, so it’s easier to recall when people start making plans." },
+      { number: "3", title: "Integrated campaigns", body: "A single creative idea can carry a campaign from the first ad through to arrival at the destination. Email gives you room to expand on the promise of an ad, explain what’s included and take interested guests straight to the relevant booking page." },
     ],
   },
   caseStudy: {
