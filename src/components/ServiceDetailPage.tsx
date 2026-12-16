@@ -217,119 +217,121 @@ export function ServiceDetailPage({ data }: { data: ServicePageData }) {
       </section>
 
       {data.comparison && (
+        {data.fit.items.length > 0 && (
         <section className={c.fitSection}>
-          <div className={`${c.inner} ${c.fitGrid}`}>
-            <div className="Reveal-module__U2Tp6W__base">
-              <p className={c.sectionLabel}>{data.comparison.label}</p>
-              <h2 className={c.displayHeading}>{data.comparison.title}</h2>
+            <div className={`${c.inner} ${c.fitGrid}`}>
+              <div className="Reveal-module__U2Tp6W__base">
+                <p className={c.sectionLabel}>{data.comparison.label}</p>
+                <h2 className={c.displayHeading}>{data.comparison.title}</h2>
+              </div>
+              <div className={`Reveal-module__U2Tp6W__base ${c.copyColumn}`}>
+                <p>{data.comparison.intro}</p>
+                {data.comparison.items.map((item) => (
+                  <div key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>{item.body}</p>
+                  </div>
+                ))}
+                {data.comparison.closing ? <p><strong>{data.comparison.closing}</strong></p> : null}
+              </div>
             </div>
-            <div className={`Reveal-module__U2Tp6W__base ${c.copyColumn}`}>
-              <p>{data.comparison.intro}</p>
-              {data.comparison.items.map((item) => (
-                <div key={item.title}>
+          </section>
+        )}
+  
+        {data.slug === "mini-golf" && (
+          <section className={c.fitSection} aria-labelledby="mini-golf-investment">
+            <div className={`${c.inner} ${c.fitGrid}`}>
+              <div>
+                <p className={c.sectionLabel}>Project investment</p>
+                <h2 className={c.displayHeading} id="mini-golf-investment">Planning your investment</h2>
+              </div>
+              <div className={c.copyColumn}>
+                <p><strong>9-hole course design — from £40,000.</strong></p>
+                <p><strong>18-hole course design — typically £68,000.</strong></p>
+                <p>These are indicative design investments for commercial projects, developed through to construction-ready drawings. The final fee depends on the site, brief, complexity and scope.</p>
+                <p>Construction is quoted separately. Site preparation, materials, lighting, theming, interactive elements and moving parts all affect the total build cost. We will discuss the likely overall investment before developing a detailed proposal.</p>
+                <p>We also help with naming, branding, websites and launch marketing where your project needs them. You can commission course design on its own.</p>
+                <a href="#project-enquiry" className={c.textLink}>Discuss your project →</a>
+              </div>
+            </div>
+          </section>
+        )}
+  
+        <section className={`${c.capabilities} ${capabilityStyles.section}`}>
+          <div className={c.inner}>
+            <div className={`Reveal-module__U2Tp6W__base ${c.sectionHead}`}>
+              <p className={c.sectionLabel}>{data.capabilities.label}</p>
+              <h2 className={c.displayHeading}>{data.capabilities.title}</h2>
+            </div>
+            <div className={`${c.capabilityGrid} ${capabilityStyles.grid}${data.slug === "campaigns-content" ? ` ${capabilityStyles.rows}` : ""}`}>
+              {data.capabilities.items.map((item) => (
+                <div className={`Reveal-module__U2Tp6W__base ${c.capability} ${capabilityStyles.item}`} key={item.number}>
                   <h3>{item.title}</h3>
                   <p>{item.body}</p>
                 </div>
               ))}
-              {data.comparison.closing ? <p><strong>{data.comparison.closing}</strong></p> : null}
             </div>
-          </div>
-        </section>
-      )}
-
-      {data.slug === "mini-golf" && (
-        <section className={c.fitSection} aria-labelledby="mini-golf-investment">
-          <div className={`${c.inner} ${c.fitGrid}`}>
-            <div>
-              <p className={c.sectionLabel}>Project investment</p>
-              <h2 className={c.displayHeading} id="mini-golf-investment">Planning your investment</h2>
-            </div>
-            <div className={c.copyColumn}>
-              <p><strong>9-hole course design — from £40,000.</strong></p>
-              <p><strong>18-hole course design — typically £68,000.</strong></p>
-              <p>These are indicative design investments for commercial projects, developed through to construction-ready drawings. The final fee depends on the site, brief, complexity and scope.</p>
-              <p>Construction is quoted separately. Site preparation, materials, lighting, theming, interactive elements and moving parts all affect the total build cost. We will discuss the likely overall investment before developing a detailed proposal.</p>
-              <p>We also help with naming, branding, websites and launch marketing where your project needs them. You can commission course design on its own.</p>
-              <a href="#project-enquiry" className={c.textLink}>Discuss your project →</a>
-            </div>
-          </div>
-        </section>
-      )}
-
-      <section className={`${c.capabilities} ${capabilityStyles.section}`}>
-        <div className={c.inner}>
-          <div className={`Reveal-module__U2Tp6W__base ${c.sectionHead}`}>
-            <p className={c.sectionLabel}>{data.capabilities.label}</p>
-            <h2 className={c.displayHeading}>{data.capabilities.title}</h2>
-          </div>
-          <div className={`${c.capabilityGrid} ${capabilityStyles.grid}${data.slug === "campaigns-content" ? ` ${capabilityStyles.rows}` : ""}`}>
-            {data.capabilities.items.map((item) => (
-              <div className={`Reveal-module__U2Tp6W__base ${c.capability} ${capabilityStyles.item}`} key={item.number}>
-                <h3>{item.title}</h3>
-                <p>{item.body}</p>
-              </div>
-            ))}
-          </div>
-          {specialistLink && (
-            <Link className={c.textLink} href={specialistLink.href}>
-              {specialistLink.label} <span aria-hidden="true">→</span>
-            </Link>
-          )}
-        </div>
-      </section>
-
-      {data.slug !== "campaigns-content" && (
-      <section className={c.process}>
-        <div className={c.inner}>
-          <div className={`Reveal-module__U2Tp6W__base ${c.sectionHead}`}>
-            <p className={c.sectionLabel}>{data.process.label}</p>
-            <h2 className={c.displayHeading}>{data.process.title}</h2>
-          </div>
-          <ol className={c.processList}>
-            {data.process.items.map((item) => (
-              <li key={item.number}>
-                <div className={`Reveal-module__U2Tp6W__base ${c.processItem}`}>
-                  <span className={c.processNumber}>{item.number}</span>
-                  <h3>{item.title}</h3>
-                  <p>{item.body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-      )}
-
-      <section className={c.caseStudy}>
-        <div className={c.inner}>
-          <div className={`${c.caseMedia}${(data.caseStudy.image.src.includes("/t2-design-solutions/") || (data.slug === "venue-concept-development" && data.caseStudy.image.src.includes("/fortune-favours/"))) ? " sd-service-case-media--landscape" : ""}${data.slug === "value-proposition-brand-strategy" ? " sd-strategy-humbug-billboard" : ""}`}>
-            <img alt={data.caseStudy.image.alt} loading="lazy" width="1400" height="900" src={data.caseStudy.image.src} />
-          </div>
-          <div className={`Reveal-module__U2Tp6W__base ${c.caseCopy}`}>
-            <p className={c.sectionLabel}>{data.caseStudy.label}</p>
-            <h2 className={c.displayHeading}>{data.caseStudy.title}</h2>
-            {data.caseStudy.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
-            {data.caseStudy.link && <Link className={c.textLink} href={data.caseStudy.link.href}>{data.caseStudy.link.label} <span aria-hidden="true">→</span></Link>}
-            {data.caseStudy.related.length > 0 && (
-              <ul className={c.relatedProof}>
-                {data.caseStudy.related.map((item, i) => <li key={i}>{item}</li>)}
-              </ul>
+            {specialistLink && (
+              <Link className={c.textLink} href={specialistLink.href}>
+                {specialistLink.label} <span aria-hidden="true">→</span>
+              </Link>
             )}
           </div>
-        </div>
-      </section>
-
-      <section className={c.fitSection}>
-        <div className={`${c.inner} ${c.fitGrid}`}>
-          <div className="Reveal-module__U2Tp6W__base">
-            <p className={c.sectionLabel}>{data.fit.label}</p>
-            <h2 className={c.displayHeading}>{data.fit.title}</h2>
+        </section>
+  
+        {data.slug !== "campaigns-content" && (
+        <section className={c.process}>
+          <div className={c.inner}>
+            <div className={`Reveal-module__U2Tp6W__base ${c.sectionHead}`}>
+              <p className={c.sectionLabel}>{data.process.label}</p>
+              <h2 className={c.displayHeading}>{data.process.title}</h2>
+            </div>
+            <ol className={c.processList}>
+              {data.process.items.map((item) => (
+                <li key={item.number}>
+                  <div className={`Reveal-module__U2Tp6W__base ${c.processItem}`}>
+                    <span className={c.processNumber}>{item.number}</span>
+                    <h3>{item.title}</h3>
+                    <p>{item.body}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
-          <div className="Reveal-module__U2Tp6W__base">
-            <ul className={c.fitList}>{data.fit.items.map((item, i) => <li key={i}>{item}</li>)}</ul>
+        </section>
+        )}
+  
+        <section className={c.caseStudy}>
+          <div className={c.inner}>
+            <div className={`${c.caseMedia}${(data.caseStudy.image.src.includes("/t2-design-solutions/") || (data.slug === "venue-concept-development" && data.caseStudy.image.src.includes("/fortune-favours/"))) ? " sd-service-case-media--landscape" : ""}${data.slug === "value-proposition-brand-strategy" ? " sd-strategy-humbug-billboard" : ""}`}>
+              <img alt={data.caseStudy.image.alt} loading="lazy" width="1400" height="900" src={data.caseStudy.image.src} />
+            </div>
+            <div className={`Reveal-module__U2Tp6W__base ${c.caseCopy}`}>
+              <p className={c.sectionLabel}>{data.caseStudy.label}</p>
+              <h2 className={c.displayHeading}>{data.caseStudy.title}</h2>
+              {data.caseStudy.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+              {data.caseStudy.link && <Link className={c.textLink} href={data.caseStudy.link.href}>{data.caseStudy.link.label} <span aria-hidden="true">→</span></Link>}
+              {data.caseStudy.related.length > 0 && (
+                <ul className={c.relatedProof}>
+                  {data.caseStudy.related.map((item, i) => <li key={i}>{item}</li>)}
+                </ul>
+              )}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+  
+        <section className={c.fitSection}>
+          <div className={`${c.inner} ${c.fitGrid}`}>
+            <div className="Reveal-module__U2Tp6W__base">
+              <p className={c.sectionLabel}>{data.fit.label}</p>
+              <h2 className={c.displayHeading}>{data.fit.title}</h2>
+            </div>
+            <div className="Reveal-module__U2Tp6W__base">
+              <ul className={c.fitList}>{data.fit.items.map((item, i) => <li key={i}>{item}</li>)}</ul>
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className={c.faqSection}>
         <div className={c.inner}>
