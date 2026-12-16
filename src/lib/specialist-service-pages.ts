@@ -133,10 +133,10 @@ export const crmPage: ServicePageData = {
     label: "CRM services",
     title: "Customer lifecycle strategy",
     items: [
-      { number: "01", title: "Customer data & segmentation", body: "We analyse booking history by venue, visit frequency, group size and spend to identify which customers to focus on and when to contact them." },
-      { number: "02", title: "Pre-visit marketing", body: "We review booking confirmations and pre-visit emails to make planning easier for guests and identify opportunities to sell upgrades and extras in advance." },
-      { number: "03", title: "CRM management & automation", body: "We write, design and manage automated welcome, birthday and rebooking emails alongside your regular campaigns." },
-      { number: "04", title: "Performance analysis", body: "We look at second bookings, time between visits and spend per booking. Where your systems allow, we report the bookings and revenue attributed to each campaign by venue." },
+      { number: "01", title: "Customer insight & segmentation", body: "The customers who spend the most on a single visit may be quite different from those worth the most over a year. That distinction can change who you invest in attracting and retaining." },
+      { number: "02", title: "Pre-visit marketing", body: "The time between booking and arrival is a valuable part of the guest experience. Good creative builds anticipation and helps guests discover what else they’d like to do while they’re with you." },
+      { number: "03", title: "Lifecycle marketing & automation", body: "Every customer has their own timetable. Automation lets a brand respond to individual buying habits at scale, from encouraging a first booking to recognising when a regular’s interest is beginning to fade." },
+      { number: "04", title: "Measuring commercial impact", body: "A campaign can generate plenty of bookings at a discount. The more useful measure is how much extra business it brought in once you account for guests who would have booked at full price." },
     ],
   },
   process: {
