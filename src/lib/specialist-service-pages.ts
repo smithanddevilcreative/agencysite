@@ -99,7 +99,7 @@ export const crmPage: ServicePageData = {
   heroTitle: "CRM & email marketing for the experience economy",
   standfirst: "CRM strategy and creative email campaigns that build demand for your destination across the full customer lifecycle, from attracting first-time visitors to building loyalty and winning back lapsed guests.",
   actions: [
-    { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Discuss a CRM audit" },
+    { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Discuss your CRM" },
     { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "See our work for Draughts" },
   ],
   heroImage: {
@@ -159,19 +159,13 @@ export const crmPage: ServicePageData = {
     link: { href: "/work/draughts/", label: "See the Draughts case study" },
     related: [],
   },
-  fit: {
-    label: "An independent perspective",
-    title: "CRM audits & consultancy",
-    items: [
-      "Group bookings can leave a large part of your audience invisible. Every guest has experienced your destination, but only the organiser may ever hear from you again.",
-      "Seasonality can make loyal visitors look like lost customers. Judging loyalty by how recently someone visited overlooks how regularly they return at the same time each year.",
-      "Strong advance sales can mean a campaign has persuaded more people to visit, or simply persuaded the same people to book earlier. Each has a different value to the business.",
-    ],
-  },
+  fit: { label: "", title: "", items: [] },
   faq: {
-    label: "Common questions",
-    title: "Platforms & reporting",
+    label: "CRM & email marketing",
+    title: "FAQs",
     items: [
+      { question: "Can you work alongside our in-house marketing team?", answer: "Yes. Some teams need help with customer strategy or campaign creative. Others want us to manage the full email programme, from planning and production to delivery and reporting." },
+      { question: "How do you approach CRM for a group of destinations?", answer: "The balance between group-wide and local campaigns depends on how much your audiences overlap. Where customers visit several locations, a shared campaign calendar helps avoid duplicate offers and competing messages." },
       { question: "Can you work with our existing email platform?", answer: "Yes. We check what your current platform can do and which booking details it receives before recommending any changes." },
       { question: "Can you measure bookings and revenue from email?", answer: "We check whether we can follow a click through to a completed booking. If tracking stops at the booking site, we’ll explain what needs to change and which figures you can rely on in the meantime." },
     ],
