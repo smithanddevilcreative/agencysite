@@ -141,11 +141,11 @@ export const crmPage: ServicePageData = {
   },
   process: {
     label: "Campaign creative",
-    title: "Brand-led email marketing",
+    title: "Building brand preference through email",
     items: [
-      { number: "1", title: "Campaign ideas", body: "We develop campaign concepts around your brand, the audience you want to reach and the bookings you want to generate." },
-      { number: "2", title: "Copy, design & photography", body: "Our studio handles art direction, copywriting, email design and photography. We can also work with your existing brand assets and campaign materials." },
-      { number: "3", title: "Integrated campaigns", body: "We adapt the campaign for email, social advertising, booking pages and in-venue signage." },
+      { number: "1", title: "A reason to choose your venue", body: "When several venues offer the same activity, the appeal of spending time at yours matters. Campaign ideas built around what guests value most about your venue give you something distinctive to sell at full price." },
+      { number: "2", title: "A recognisable creative style", body: "Art direction, photography and tone of voice give your emails the character of the venue itself. Even when someone has no immediate plans to book, each campaign can make your brand easier to recall when they do." },
+      { number: "3", title: "Integrated campaigns", body: "An idea developed for a launch or a seasonal campaign can work across advertising, email and the venue itself. Email gives you room to expand on the promise of an ad, explain what’s included and take interested guests straight to the relevant booking page." },
     ],
   },
   caseStudy: {
