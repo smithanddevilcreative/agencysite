@@ -93,8 +93,8 @@ export const wayfindingPage: ServicePageData = {
 
 export const crmPage: ServicePageData = {
   slug: "crm-email-marketing",
-  title: "CRM & Email Marketing for Attractions & Destinations | Smith & Devil",
-  description: "CRM strategy and managed email marketing for visitor attractions, hospitality brands and leisure destinations, from acquisition to loyalty and reactivation.",
+  title: "CRM & Email Marketing Agency for Attractions | Smith & Devil",
+  description: "CRM strategy and creative email campaigns for attractions, hospitality and leisure destinations. Win first bookings, grow loyalty and bring lapsed guests back.",
   kicker: "Visitor attractions, hospitality & leisure destinations",
   heroTitle: "CRM & email marketing for the experience economy",
   standfirst: "CRM strategy and creative email campaigns that build demand for your destination across the full customer lifecycle, from attracting first-time visitors to building loyalty and winning back lapsed guests.",
