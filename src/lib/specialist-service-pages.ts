@@ -93,11 +93,11 @@ export const wayfindingPage: ServicePageData = {
 
 export const crmPage: ServicePageData = {
   slug: "crm-email-marketing",
-  title: "CRM & Email Marketing for Hospitality & Leisure | Smith & Devil",
-  description: "CRM strategy and managed email marketing for hospitality, leisure and attractions. See how Draughts attributed £14,125 to its first three email flows.",
-  kicker: "Hospitality, leisure & attractions",
+  title: "CRM & Email Marketing for Attractions & Destinations | Smith & Devil",
+  description: "CRM strategy and managed email marketing for visitor attractions, hospitality brands and leisure destinations, from acquisition to loyalty and reactivation.",
+  kicker: "Visitor attractions, hospitality & leisure destinations",
   heroTitle: "CRM & email marketing for the experience economy",
-  standfirst: "We plan and manage CRM and email campaigns across the full customer lifecycle, from attracting new customers and securing first bookings to growing loyalty and winning back lapsed guests.",
+  standfirst: "CRM strategy and creative email campaigns that build demand for your destination across the full customer lifecycle, from attracting first-time visitors to building loyalty and winning back lapsed guests.",
   actions: [
     { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Discuss a CRM audit" },
     { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "See our work for Draughts" },
@@ -123,10 +123,10 @@ export const crmPage: ServicePageData = {
   ],
   argument: {
     label: "Our sector experience",
-    title: "Specialist knowledge of hospitality, leisure and attractions",
+    title: "Experience in destination marketing",
     paragraphs: [
-      "Our work in hospitality and leisure spans brand strategy, venue design, booking websites and marketing. That gives us a detailed understanding of how customers choose a venue, organise a visit and decide what to spend.",
-      "We plan CRM activity around your trading patterns, capacity and booking lead times. For operators with several venues, we tailor the programme to each location.",
+      "Our work spans brand strategy, experience design and marketing for visitor attractions, competitive socialising and hospitality. That perspective helps us identify what makes a destination worth travelling for and what might draw people back.",
+      "The balance between attracting new visitors and encouraging repeat visits depends in part on where people travel from. For operators with several locations, that balance can vary considerably across the estate.",
     ],
   },
   capabilities: {
@@ -143,17 +143,17 @@ export const crmPage: ServicePageData = {
     label: "Campaign creative",
     title: "Building brand preference through email",
     items: [
-      { number: "1", title: "Destination appeal", body: "The strongest campaigns make the destination itself a draw. Bringing its character, atmosphere and experiences together gives people a reason to choose you, even when they can find the same activity closer to home." },
+      { number: "1", title: "Destination appeal", body: "People often have a choice of places to enjoy the same activity. Campaigns that capture the character of a destination and the atmosphere of a visit help build a preference for yours." },
       { number: "2", title: "A recognisable creative style", body: "Consistent art direction, photography and tone of voice make your campaigns recognisable. Each email builds familiarity with your brand, so it’s easier to recall when people start making plans." },
       { number: "3", title: "Integrated campaigns", body: "A single creative idea can carry a campaign from the first ad through to arrival at the destination. Email gives you room to expand on the promise of an ad, explain what’s included and take interested guests straight to the relevant booking page." },
     ],
   },
   caseStudy: {
-    image: { src: "/images/work/draughts/reactivation-clean-desktop.png", alt: "Draughts reactivation email with venue photography and booking links" },
+    image: { src: "/images/work/draughts/reactivation-clean-desktop.png", alt: "Draughts reactivation email with photography of the board game bar and booking links" },
     label: "Draughts",
     title: "£14,125 in attributed revenue from three email flows",
     paragraphs: [
-      "Draughts had 18,000 customer records and a problem getting emails into inboxes. We fixed the delivery issues, redesigned the emails and contacted customers in stages, grouped by venue and how recently they’d visited.",
+      "Draughts had 18,000 customer records and a problem getting emails into inboxes. We fixed the delivery issues, redesigned the emails and contacted customers in stages, grouped by which bar they’d visited and how recently.",
       "Hundreds of customers engaged with the emails again. We then built automated welcome and birthday campaigns for Draughts.",
     ],
     link: { href: "/work/draughts/", label: "See the Draughts case study" },
