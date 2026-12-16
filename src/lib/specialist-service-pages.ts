@@ -143,9 +143,9 @@ export const crmPage: ServicePageData = {
     label: "Campaign creative",
     title: "Brand-led email marketing",
     items: [
-      { number: "1", title: "Campaign ideas", body: "We develop ideas around the experience you’re selling. A Boxing Day campaign for a sports bar might lead with the pleasure of getting everyone out of the house, with the fixture list there to help people pick a time." },
-      { number: "2", title: "Copy, design & photography", body: "Our writers, designers and photographers work together on the email. For a private karaoke room, a shot of the whole group mid-song can tell you far more about the night than a photograph of an empty booth." },
-      { number: "3", title: "Integrated campaigns", body: "We develop a single campaign idea across email, social advertising, booking pages and in-venue signage, adapting the copy and design for each." },
+      { number: "1", title: "Campaign ideas", body: "We develop campaign concepts around your brand, the audience you want to reach and the bookings you want to generate." },
+      { number: "2", title: "Copy, design & photography", body: "Our studio handles art direction, copywriting, email design and photography. We can also work with your existing brand assets and campaign materials." },
+      { number: "3", title: "Integrated campaigns", body: "We adapt the campaign for email, social advertising, booking pages and in-venue signage." },
     ],
   },
   caseStudy: {
