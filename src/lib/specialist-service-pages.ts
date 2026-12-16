@@ -125,17 +125,17 @@ export const crmPage: ServicePageData = {
     label: "Our sector experience",
     title: "Specialist knowledge of hospitality, leisure and attractions",
     paragraphs: [
-      "We design brands, venues and booking websites for the same businesses we market. One of the first things we look at is who organises a visit. A party of twelve might give you a single name in your booking system. That person has just persuaded eleven friends to spend an evening with you.",
-      "For a group organiser, an email with a choice of packages, a price per person and a link they can share could save a dozen messages in the group chat. That’s the kind of detail we look for when planning your campaigns.",
+      "Our work in hospitality and leisure spans brand strategy, venue design, booking websites and marketing. That gives us a detailed understanding of how customers choose a venue, organise a visit and decide what to spend.",
+      "We plan CRM activity around your trading patterns, capacity and booking lead times. For operators with several venues, we tailor the programme to each location.",
     ],
   },
   capabilities: {
     label: "CRM services",
     title: "Customer lifecycle strategy",
     items: [
-      { number: "01", title: "Customer data & segmentation", body: "We look at who books, what they buy and how often they visit. A family returning every summer may be as loyal as a pool player who books a table every Thursday. Each needs a different timetable for follow-up." },
-      { number: "02", title: "Pre-visit marketing", body: "We review what guests receive between booking and arrival. For a group that’s booked bowling, that could be the best time to offer a second game or arrange food for the whole party." },
-      { number: "03", title: "CRM management & automation", body: "We build and run welcome, birthday and rebooking campaigns alongside your seasonal programme. For an annual event, we can time an invitation around the date a customer booked last year." },
+      { number: "01", title: "Customer data & segmentation", body: "We analyse booking history by venue, visit frequency, group size and spend to identify which customers to focus on and when to contact them." },
+      { number: "02", title: "Pre-visit marketing", body: "We review booking confirmations and pre-visit emails to make planning easier for guests and identify opportunities to sell upgrades and extras in advance." },
+      { number: "03", title: "CRM management & automation", body: "We write, design and manage automated welcome, birthday and rebooking emails alongside your regular campaigns." },
       { number: "04", title: "Performance analysis", body: "We look at second bookings, time between visits and spend per booking. Where your systems allow, we report the bookings and revenue attributed to each campaign by venue." },
     ],
   },
