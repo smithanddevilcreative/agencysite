@@ -160,12 +160,12 @@ export const crmPage: ServicePageData = {
     related: [],
   },
   fit: {
-    label: "Independent review",
+    label: "An independent perspective",
     title: "CRM audits & consultancy",
     items: [
-      "We review how customer details pass from your booking system to your mailing list and check which audiences you can reach.",
-      "We read the emails a guest receives from sign-up onwards, looking for gaps, duplication and missed opportunities to take a booking.",
-      "You receive a prioritised plan covering what to fix, which campaigns to test first and how to measure the results.",
+      "Group bookings can leave a large part of your audience invisible. Every guest has experienced your destination, but only the organiser may ever hear from you again.",
+      "Seasonality can make loyal visitors look like lost customers. Judging loyalty by how recently someone visited overlooks how regularly they return at the same time each year.",
+      "Strong advance sales can mean a campaign has persuaded more people to visit, or simply persuaded the same people to book earlier. Each has a different value to the business.",
     ],
   },
   faq: {
