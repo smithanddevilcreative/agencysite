@@ -97,7 +97,7 @@ export const crmPage: ServicePageData = {
   description: "CRM strategy and managed email marketing for hospitality, leisure and attractions. See how Draughts attributed £14,125 to its first three email flows.",
   kicker: "Hospitality, leisure & attractions",
   heroTitle: "CRM & email marketing for the experience economy",
-  standfirst: "We help operators increase visit frequency and spend per head. We plan your customer marketing, develop the creative and manage the campaigns, from the first booking through to the next visit.",
+  standfirst: "We plan and manage CRM and email campaigns across the full customer lifecycle, from attracting new customers and securing first bookings to growing loyalty and winning back lapsed guests.",
   actions: [
     { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Discuss a CRM audit" },
     { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "See our work for Draughts" },
