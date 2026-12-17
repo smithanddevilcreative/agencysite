@@ -628,6 +628,7 @@ export const thinkingArticles: ThinkingArticle[] = [
 },
 {
   "slug": "hospitality-brand-experience-strategy",
+  "publishedAt": "2026-12-17T13:10:44.706Z",
   "title": "Designing the whole customer experience",
   "seoTitle": "Hospitality Customer Experience Design | Smith & Devil",
   "description": "Connecting the website, booking journey, in-venue experience and post-visit communication to improve customer experience and repeat visits.",
