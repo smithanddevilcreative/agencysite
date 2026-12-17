@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/prepare-public.mjs && next dev",
-    "build": "node scripts/prepare-public.mjs && next build",
+    "build": "node scripts/prepare-public.mjs && next build && node scripts/sync-project-sitemap.mjs",
     "start": "next start",
     "lint": "eslint"
   },
