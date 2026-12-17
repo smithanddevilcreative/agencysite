@@ -1,0 +1,70 @@
+# smithanddevil.com — 301s from the old site to the new one
+# Source: Google Search Console, old URLs still indexed or still getting impressions (Dec 2026)
+# Goes in public/_redirects so the Next.js static export copies it to the site root. Netlify reads it on deploy.
+# Order matters: specific rules first, catch-alls last.
+
+# --- Wonderball / The Park RVA (biggest one: ~6,900 impressions) ---
+/project/wonderball-the-park-rva        /work/wonderball-mini-golf/   301
+/post/the-park-rva-first-look           /work/wonderball-mini-golf/   301
+/post/wonderball-makes-the-news         /work/wonderball-mini-golf/   301
+/post/smith-devil-to-develop-new-us-crazy-golf-experience-in-city-famous-for-its-art-scene   /work/wonderball-mini-golf/   301
+
+# --- Mini golf ---
+/what-we-do/mini-golf-design            /services/mini-golf/          301
+/archive/minigolf-design                /services/mini-golf/          301
+
+# --- Projects that exist on the new site ---
+/project/fortune-favours                /work/fortune-favours/        301
+/project/fortune-favours-2              /work/fortune-favours/        301
+/project/t2-design-solutions            /work/t2-design-solutions/    301
+/project/mama-bamboo                    /work/mama-bamboo/            301
+/project/mighty-adventures              /work/mighty-adventures/      301
+/project/mighty-adventures-brand        /work/mighty-adventures/      301
+/project/more-concierge                 /work/more-concierge/         301
+/project/precision-microdrives          /work/precision-microdrives/  301
+/project/humbug                         /work/humbug/                 301
+/project/pop-playrooms                  /work/pop-playrooms/          301
+
+# CHECK: Pop Golf sent to Mighty Adventures (Google pairs them: "pop golf / mighty adventures", 1,427 impressions)
+/project/pop-golf                       /work/mighty-adventures/      301
+/post/self-made-artist-eve-yasmine-chooses-pop-golf-for-her-latest-video   /work/mighty-adventures/   301
+/post/dreamingless-issue-61-featuring-pop-golf                             /work/mighty-adventures/   301
+
+# --- Posts about a project ---
+/post/how-ai-helped-us-raise-the-dive-bar-for-humbug   /work/humbug/   301
+/post/the-spectacular-launch-of-maj-narodni-entertainment-centre-prague-and-how-they-got-things-so-right   /work/levels/   301
+
+# --- Posts and old service pages -> nearest new page ---
+/post/opening-a-new-hospitality-concept-or-venue-in-2024-lets-make-your-pitch-deck-pitch-perfect   /thinking/branding-new-hospitality-concept/   301
+/post/interior-branding-what-it-is-and-why-you-need-it   /services/venue-experience-design/   301
+/post/always-on-the-permanence-of-visual-storytelling-through-branded-content   /services/campaigns-content/   301
+/post/meet-our-video-production-partners   /services/campaigns-content/   301
+/what-we-do/venue-concept-design        /services/venue-experience-design/   301
+/venue-concept-design                   /services/venue-experience-design/   301
+/what-we-do/hospitality                 /services/brand-strategy-design/     301
+/what-we-do/creative-studio             /services/                           301
+/category/competitive-socialising       /thinking/competitive-socialising-brand-strategy/   301
+/category/digital                       /services/digital-web/               301
+/category/brand                         /services/brand-strategy-design/     301
+
+# --- Old site pages ---
+/about                                  /studio/     301
+/projects                               /work/       301
+/interesting                            /thinking/   301
+/rss.xml                                /thinking/   301
+
+# CHECK: Nologo story (1,675 impressions) — /studio/ only makes sense if Studio mentions Nologo. Otherwise point it at /thinking/.
+/post/that-time-we-launched-a-bicycle-brand   /thinking/   301
+
+# CHECK: projects not on the new site — sent to the Work index
+/project/the-grove-media                /work/   301
+/project/angels-demons                  /work/   301
+/project/duguud-launch                  /work/   301
+/project/dash-rides                     /work/   301
+
+# --- Catch-alls for anything else from the old site ---
+/project/*                              /work/       301
+/post/*                                 /thinking/   301
+/what-we-do/*                           /services/   301
+/category/*                             /thinking/   301
+/archive/*                              /work/       301
