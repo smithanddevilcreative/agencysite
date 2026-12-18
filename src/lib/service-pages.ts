@@ -258,7 +258,7 @@ export const servicePages: Record<string, ServicePageData> = {
       "src": "/images/pop-playrooms.webp",
       "alt": "Pop Playrooms competitive socialising brand"
     },
-    "proofLine": "Pop Playrooms: a music-led brand and competitive socialising concept delivered across Wembley and Kingston upon Thames.",
+    "proofLine": "",
     "argument": {
       "label": "Why it matters",
       "title": "A brand people can believe in — and a business can use.",
@@ -457,14 +457,14 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         "className": "service-module__T4otXW__secondaryAction",
         "href": "/work/humbug",
-        "label": "See the Humbug campaign"
+        "label": "View campaign case study"
       }
     ],
     "heroImage": {
       "src": "/images/humbug.jpg",
       "alt": "Rock-and-roll Santa performing at Humbug"
     },
-    "proofLine": "Humbug sold 12,000 tickets and filled 90% of key dates within one week of going on sale.",
+    "proofLine": "",
     "argument": {
       "label": "Why it matters",
       "title": "Make them want in.",
@@ -840,10 +840,10 @@ export const servicePages: Record<string, ServicePageData> = {
         }
       ]
     },
-    "proofLine": "Pop Playrooms: brand, mini golf and interior design across Wembley and Kingston upon Thames.",
+    "proofLine": "",
     "argument": {
       "label": "Why it matters",
-      "title": "The space is part of the product.",
+      "title": "Space, atmosphere and experience.",
       "paragraphs": [
         "People feel the difference when a place has been properly considered. The atmosphere draws them in. The details reward their attention. Everything feels like it belongs.",
         "We give your brand a physical presence, with interiors, graphics and experiences that make the place your own. Somewhere customers want to spend their time, and their money."
@@ -1026,7 +1026,7 @@ export const servicePages: Record<string, ServicePageData> = {
   "mini-golf": {
     "slug": "mini-golf",
     "title": "Mini Golf Course Designers & Builders UK | Smith & Devil",
-    "description": "Premium mini golf course design and build in the UK and internationally. Explore our work for Levels Prague, Pop Playrooms and Mighty Adventures.",
+    "description": "Premium themed mini golf course design and build for leisure destinations and visitor attractions in the UK and internationally.",
     "kicker": "Mini Golf Design & Build",
     "heroTitle": "Mini Golf Design & Build",
     "standfirst": "We design and build premium themed mini golf courses that tell a story through play. You might find yourself on the set of a music video or playing through a fairground, complete with a carousel horse. The scenery makes for good photos, and the holes are designed to be as much fun on the second round as the first.",
@@ -1067,14 +1067,14 @@ export const servicePages: Record<string, ServicePageData> = {
         },
         {
           "title": "Keep groups moving",
-          "body": "We plan the order and difficulty of the holes, with room for groups to wait and watch. At Pop Playrooms, we made each hole feel like a pop video set, giving players something to do and photograph between shots."
+          "body": "We plan the order and difficulty of the holes, with room for groups to wait and watch. An imaginative setting gives players things to discover and photograph between shots."
         },
         {
           "title": "Build it for daily use",
           "body": "We develop the course and theming through to construction-ready drawings, then coordinate fabrication and installation. We consider how staff will clean, maintain and reset the course while it is still on the drawing board."
         }
       ],
-      "closing": "At Levels Prague, the 18-hole indoor course recorded 13,000 rounds in its first three months."
+      "closing": ""
     },
     "capabilities": {
       "label": "What we do",
@@ -1173,7 +1173,7 @@ export const servicePages: Record<string, ServicePageData> = {
         },
         {
           "question": "Do you work on mini golf projects outside the UK?",
-          "answer": "Yes. We work with UK and international operators, developers and design teams. Our 18-hole course at Levels Prague brings together course design, theming and build delivery inside a major entertainment venue."
+          "answer": "Yes. We work with UK and international operators, developers and design teams, from course design and theming to fabrication and installation."
         },
         {
           "question": "Can you work with an architect or existing contractor?",
@@ -1251,7 +1251,7 @@ export const servicePages: Record<string, ServicePageData> = {
       "src": "/images/mighty-adventures.jpg",
       "alt": "A family exploring the Mighty Adventures dinosaur world"
     },
-    "proofLine": "Mighty Adventures grew from the first concept to three family mini golf venues in two years.",
+    "proofLine": "",
     "argument": {
       "label": "Why it matters",
       "title": "Give people more reasons to visit—and return.",

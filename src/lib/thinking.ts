@@ -31,15 +31,15 @@ export const thinkingArticles: ThinkingArticle[] = [
 {
   "slug": "the-business-of-being-worth-visiting",
   "publishedAt": "2026-11-19",
-  "title": "The business of being worth visiting.",
-  "seoTitle": "The Business of Being Worth Visiting | Smith & Devil",
+  "title": "What makes a place worth visiting?",
+  "seoTitle": "What Makes a Place Worth Visiting? | Smith & Devil",
   "description": "How creative strategy, storytelling, venue design and programming give hospitality and attractions businesses stronger reasons for customers to visit and return.",
   "eyebrow": "Creative strategy / Visitation",
   "standfirst": "How creative strategy, storytelling and experience design can help hospitality and attractions businesses grow.",
   "heroImage": {
     "src": "/images/levels.webp",
     "alt": "Levels @ Máj mini golf venue experience in Prague",
-    "caption": "Levels @ Máj: an 18-hole mini golf experience inside Prague's entertainment complex.",
+    "caption": "An 18-hole course within a multi-activity entertainment destination.",
     "href": "/work/levels"
   },
   "sections": [
@@ -74,13 +74,13 @@ export const thinkingArticles: ThinkingArticle[] = [
         "In a hospitality venue, it might come from the building's history, the neighbourhood, a cultural reference or a particular attitude towards hospitality.",
         "Whatever the starting point, a strong idea can inform the interiors, the customer journey, the food and drink offer, the staff experience and the details people remember afterwards.",
         "It also gives the business something distinctive to build on.",
-        "For Wonderball at The Park RVA in Virginia, we took the familiar idea of a day in the park and turned it into two mini golf courses, moving from parkland play to the colour of the fairground. The setting gave us a world of details to design around, including skate ramps, giant ice creams and a carousel horse.",
+        "A themed course built around a single idea can make every obstacle, piece of scenery and moment of discovery feel like part of a world worth exploring.",
         "A neon sign can make a decent photograph. It's probably going to take a bit more than that to build a lasting relationship with your customers."
       ],
       "media": {
         "src": "https://cdn.sanity.io/images/6y2dn5q3/production/8399b6c9d0f6372b4da2c45ca2b01e97e8d463e8-3087x1931.jpg",
         "alt": "Wonderball mini golf attraction at The Park RVA, Richmond",
-        "caption": "Wonderball: two mini golf courses inspired by a day in the park, from skate ramps to fairground spectacle.",
+        "caption": "Playful scenery can make a familiar activity into a world of its own.",
         "href": "/work/wonderball-mini-golf"
       }
     },
@@ -147,28 +147,27 @@ export const thinkingArticles: ThinkingArticle[] = [
   "publishedAt": "2026-12-01T09:00:00Z",
   "title": "How do you sell an experience nobody's experienced yet?",
   "seoTitle": "Selling Immersive Experiences | Smith & Devil",
-  "description": "What Humbug taught us about giving audiences a compelling reason to book an unfamiliar live experience.",
+  "description": "How to give audiences a compelling reason to book an unfamiliar live experience.",
   "eyebrow": "Immersive experiences / Strategy",
   "standfirst": "When the show is unusual, the hardest part can be explaining why someone should book it.",
   "heroImage": {
     "src": "https://cdn.sanity.io/images/6y2dn5q3/production/3cb5ada47d21360c09a34a920220d362925c2276-2200x1200.jpg",
     "alt": "Present-wrapped entrance tunnel at the Humbug Christmas experience",
-    "caption": "Humbug's present-wrapped entrance: the audience steps into the story before the show starts.",
+    "caption": "An entrance that immerses the audience in the story before the show starts.",
     "href": "/work/humbug"
   },
   "sections": [
     {
       "paragraphs": [
-        "Try explaining Humbug to someone who's never heard of it. There's Santa, a live band, audience games, a bar, a cast of oddballs and a Christmas story that doesn't behave quite like the ones you grew up with.",
-        "It's a cracking night out. It's also a lot to cram into an advert.",
-        "When people are buying a ticket for something unfamiliar, they need enough to imagine the evening. A long list of features is rarely the best way to do that."
+        "Imagine trying to explain a show that brings together live music, audience participation, comedy and a story nobody knows yet.",
+        "It's a lot to cram into an advert. When people are buying a ticket for something unfamiliar, they need enough to imagine the evening. A long list of features is rarely the best way to do that."
       ]
     },
     {
       "heading": "Sell the night people want to have",
       "paragraphs": [
-        "For Humbug, we started with the kind of evening people were looking for. A Christmas party with live entertainment, plenty of laughs and an excuse to get a group together.",
-        "Santa's dive bar gave us a place, a character and an attitude to hang the whole thing on. As the show evolved, so did the story and the campaign. There was always a clear idea people could explain to their friends.",
+        "Start with the evening people are looking for: perhaps a party with live entertainment, plenty of laughs and an excuse to get a group together.",
+        "A distinctive setting, character or attitude can make an unfamiliar format intuitively exciting. It gives people something they can explain to their friends without sending them a synopsis.",
         "You don't have to spoil the surprises to sell an immersive experience. In fact, please don't. But people should have a decent idea of what they're signing up for."
       ]
     },
@@ -181,11 +180,10 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "The experience and the marketing should develop together",
+      "heading": "From show concept to ticket sales",
       "paragraphs": [
         "There's useful creative work to do long before tickets go on sale. The audience, the occasion and the promise can influence the show format, the venue, the booking journey and the campaign.",
-        "With Humbug we've worked across the brand, experience and marketing over three Christmas seasons. That meant the story people saw in the advertising had a proper relationship with the night they came to enjoy.",
-        "Over those three years, the production sold 30,000 tickets. A good reminder that the commercial story and the creative one have to get along."
+        "Developing the creative proposition alongside the experience gives the marketing something authentic to sell. It also gives the production team a clearer idea of what the audience will be expecting."
       ]
     }
   ],
@@ -211,7 +209,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/allstars-sports-bars/omni-darts.jpg",
     "alt": "OMNI auto-scoring darts technology at Allstars Sports Bar",
-    "caption": "OMNI auto-scoring darts at Allstars Sports Bars: premium equipment for players who value the quality of their game.",
+    "caption": "Auto-scoring darts: premium equipment for players who value the quality of their game.",
     "href": "/work/allstars-sports-bars"
   },
   "sections": [
@@ -250,7 +248,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "https://cdn.sanity.io/images/6y2dn5q3/production/e20b78d33ad6b767a6dc0a5650c040c95f0fad10-3089x1722.jpg",
     "alt": "Wonderball's bespoke mini golf courses at The Park RVA in Richmond, Virginia",
-    "caption": "Wonderball: two courses with a connected park-and-fairground idea, designed and built for The Park RVA.",
+    "caption": "Two themed courses with a connected park-and-fairground idea.",
     "href": "/work/wonderball-mini-golf"
   },
   "sections": [
@@ -273,12 +271,12 @@ export const thinkingArticles: ThinkingArticle[] = [
       "heading": "Give the design something to work with",
       "paragraphs": [
         "A good creative brief gives a venue a character of its own. It might be a story visitors explore, a particular atmosphere or a simple idea that holds several experiences together.",
-        "For Wonderball at The Park RVA, we built two mini golf courses around a day in the park, moving from familiar parkland to the colour and spectacle of the fairground. That idea gave the obstacles, scenery and journey something to belong to. We then managed the design, fabrication and installation.",
+        "A family adventure, a world inspired by music or a celebration of local culture can all provide fertile creative territory. The idea influences what people encounter, photograph and talk about long after the visit.",
         "That sort of thinking makes design decisions easier because there's a reason behind them. It can also give the venue scope to evolve."
       ]
     },
     {
-      "heading": "The conversation belongs around one table",
+      "heading": "Get everyone around the table",
       "paragraphs": [
         "Founders, operators, designers and commercial people will all see different things in a plan. That's useful, provided those conversations happen before walls, equipment and budgets are fixed.",
         "We like to start with the customer, the proposition and the way the venue needs to work. Then the space can do a much better job of bringing the business to life.",
@@ -308,7 +306,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/mighty-adventures.jpg",
     "alt": "Family exploring the Mighty Adventures themed mini golf experience",
-    "caption": "Mighty Adventures: the family adventure gave the mini golf a much richer reason to visit.",
+    "caption": "Storytelling gives a familiar family activity another dimension.",
     "href": "/work/mighty-adventures"
   },
   "sections": [
@@ -329,16 +327,16 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "A dinosaur can do quite a lot of work",
+      "heading": "How far can you take an idea?",
       "paragraphs": [
-        "With Mighty Adventures, we had a family mini golf offer built around dinosaurs. We developed it into a mission-led experience with characters and stories that children could discover as they played.",
-        "Those characters went into books, course signage and learning activities. We also worked with teachers on curriculum-linked materials, giving schools a reason to see the venue as a trip worth organising.",
-        "The proposition gave us opportunities beyond the round of golf. That's the sort of thing a good strategic idea should do."
+        "A strong family proposition can turn a familiar activity into an adventure. Characters, missions and discoveries create a world children can explore as they play.",
+        "That same idea might inspire books, learning activities and school visits, opening up opportunities beyond a single round of golf.",
+        "A good proposition is a source of creative and commercial ideas for the whole business."
       ],
       "media": {
         "src": "/images/work/mighty-adventures/signage-kids.jpg",
         "alt": "Children exploring character storytelling signage at Mighty Adventures",
-        "caption": "The story turned course signage and learning activities into part of the visit.",
+        "caption": "Signage and learning activities can become part of the story.",
         "href": "/work/mighty-adventures"
       }
     },
@@ -372,7 +370,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/fortune-favours/lead.webp",
     "alt": "Fortune Favours entertainment brand concept identity",
-    "caption": "Fortune Favours: a brand developed for an ambitious multi-location entertainment concept.",
+    "caption": "An identity designed for an ambitious multi-location entertainment concept.",
     "href": "/work/fortune-favours"
   },
   "sections": [
@@ -399,16 +397,16 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "Fortune Favours: an attitude that could travel",
+      "heading": "An attitude that can travel",
       "paragraphs": [
-        "Fortune Favours was developed as a brand for a proposed multi-venue entertainment business with ambitions across European cities. The challenge was to create an identity that could work in very different buildings without losing its personality.",
-        "We took inspiration from the creative confidence of Manchester's Factory Records scene. The resulting identity, tone and interior direction had a shared attitude: 'Nothing ventured, nothing gained'.",
-        "It's concept and brand-development work, rather than a claim about live venue performance. The ambition was to create an idea capable of travelling from one location to another while still feeling like Fortune Favours."
+        "For a multi-location hospitality brand, a strong position gives each new venue a recognisable personality without requiring every building to look the same.",
+        "A distinctive cultural reference or creative philosophy can influence the name, tone, identity, interiors and programming. It gives a local team something meaningful to interpret.",
+        "That flexibility matters when a business wants to expand into different cities, neighbourhoods or markets."
       ],
       "media": {
         "src": "/images/work/fortune-favours/09.webp",
         "alt": "Fortune Favours brand and interior concept application",
-        "caption": "The brand's visual language was designed to work across different settings.",
+        "caption": "A visual language designed to work across different settings.",
         "href": "/work/fortune-favours"
       }
     },
@@ -443,7 +441,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/allstars-sports-bowl/cards/allstars_sports_bowl_weston_families_select-7405751.jpg",
     "alt": "Family enjoying bowling at Allstars Sports Bowl",
-    "caption": "Allstars Sports Bowl: people choose activities for the time they'll have together.",
+    "caption": "People choose activities for the time they'll have together.",
     "href": "/work/allstars-sports-bowl"
   },
   "sections": [
@@ -455,7 +453,7 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "The occasion does a lot of the selling",
+      "heading": "A birthday, a date or a night out?",
       "paragraphs": [
         "A family needs an easy afternoon: a game the children can enjoy, somewhere to sit and a booking that doesn't require a phone call and three follow-up emails.",
         "A group of friends might care more about music, drinks and whether they can play another round. A couple might want something fun that leaves room for conversation.",
@@ -466,13 +464,13 @@ export const thinkingArticles: ThinkingArticle[] = [
       "heading": "Design around what makes the visit enjoyable",
       "paragraphs": [
         "This thinking can affect some surprisingly practical choices. The layout between games and the bar. How groups move through a venue. Whether the experience has moments worth sharing. How a family with younger children navigates the place.",
-        "At Mighty Adventures, the golf is wrapped in a family adventure with characters and a mission. Those details give parents and children something to follow together as they play.",
+        "A family attraction can introduce characters and a mission that parents and children follow together as they play.",
         "The activity remains mini golf, but the design gives the visit its own character."
       ],
       "media": {
         "src": "/images/mighty-adventures.jpg",
         "alt": "Family exploring the Mighty Adventures themed mini golf experience",
-        "caption": "Mighty Adventures: the story becomes part of the family activity.",
+        "caption": "A story can become part of the family activity.",
         "href": "/work/mighty-adventures"
       }
     },
@@ -507,7 +505,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/pop-playrooms/01.webp",
     "alt": "Pop Playrooms branded entertainment venue and mini golf concept",
-    "caption": "Pop Playrooms: the energy of pop music gave a multi-activity venue a shared identity.",
+    "caption": "A shared creative idea brings multiple activities together.",
     "href": "/work/pop-playrooms"
   },
   "sections": [
@@ -526,11 +524,11 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "Pop Playrooms found its rhythm in pop music",
+      "heading": "One idea, a whole venue",
       "paragraphs": [
-        "Pop Playrooms brought mini golf and other competitive socialising activities together across its venues. We built the creative direction around the energy of pop music and performance.",
-        "The mini golf placed players on the sets of imagined pop music videos, giving the courses their own moments to explore and share. That thinking travelled into the identity, interiors, signage, website and launch creative.",
-        "It gave the different activities a reason to feel like part of the same place. And it was considerably more interesting than decorating every room with a different neon slogan."
+        "A venue that brings several activities together has a particularly interesting branding challenge. A shared creative idea can give a bar, a golf course and other games a character of their own while making them feel like part of the same place.",
+        "Music, for instance, offers a rich world of visual references, atmosphere, language and moments of performance. All of those can translate into the interior, the customer journey and the way people play.",
+        "When the creative idea informs the experience itself, every new activity, campaign or location can build on it."
       ]
     },
     {
@@ -570,7 +568,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/strike/20220619_strike_1041.webp",
     "alt": "Guests enjoying the atmosphere at Strike bowling and hospitality venue",
-    "caption": "Strike: our film and photography presented the Wandsworth venue as a complete night out.",
+    "caption": "Games and hospitality combine to create a complete night out.",
     "href": "/work/strike"
   },
   "sections": [
@@ -590,7 +588,7 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "The bar isn't an optional extra",
+      "heading": "Good games, great hospitality",
       "paragraphs": [
         "Food and drink can be a major part of the business, so the offer and the service need to suit the way people play. A complicated ordering system or nowhere comfortable to sit can undo a lot of otherwise excellent design.",
         "Equally, a brilliant drinks offer can make an ordinary game feel like a proper occasion. It's worth thinking about the two together when you're planning the venue."
@@ -598,7 +596,7 @@ export const thinkingArticles: ThinkingArticle[] = [
       "media": {
         "src": "/images/work/allstars-sports-bars/pool-player.jpg",
         "alt": "A customer playing pool at Allstars Sports Bar",
-        "caption": "The game, the company and the venue atmosphere all contribute to the night.",
+        "caption": "Games, company and atmosphere all contribute to the evening.",
         "href": "/work/allstars-sports-bars"
       }
     },
@@ -606,7 +604,7 @@ export const thinkingArticles: ThinkingArticle[] = [
       "heading": "Give people another reason to organise it",
       "paragraphs": [
         "Leagues, alternative game formats, competitions and seasonal events can turn a place someone tries once into somewhere their group returns to. Sometimes the best reason to come back is simply that it became their regular Thursday night.",
-        "We've worked on the venue concept and brand experience at Pop Playrooms, and on film, photography and menus for Strike. Different briefs, but the same useful question runs through both: what will make someone want to spend their evening here?",
+        "A distinctive venue concept, a well-considered hospitality offer and the way the experience is presented online all influence what will make someone want to spend their evening there.",
         "Once you've worked that out, the marketing has a far better story to tell."
       ]
     }
@@ -637,7 +635,7 @@ export const thinkingArticles: ThinkingArticle[] = [
   "heroImage": {
     "src": "/images/work/draughts/draughts-lead.jpg",
     "alt": "Draughts board game café customer experience",
-    "caption": "Draughts: a better relationship with previous visitors started with making the existing customer data useful.",
+    "caption": "Customer relationships can extend well beyond the venue.",
     "href": "/work/draughts"
   },
   "sections": [
@@ -649,31 +647,31 @@ export const thinkingArticles: ThinkingArticle[] = [
       ]
     },
     {
-      "heading": "The website is part of the experience",
+      "heading": "Hospitality starts before arrival",
       "paragraphs": [
-        "People need to understand what they're booking, who it's for, what it costs and where they're supposed to turn up. They shouldn't need to phone the venue to solve a puzzle you accidentally put on the booking page.",
-        "With Allstars Sports Bowl, we built a digital home for several venues, with individual activities, local offers and booking journeys. The work included filming and photographing the actual experience so customers could see the places they were choosing.",
-        "That's useful creative work, but it's also practical: making the offer easier to find and easier to buy."
+        "People need to understand what they're booking, who it's for, what it costs and where they're supposed to turn up. A confusing website can undo the appeal of an otherwise brilliant venue.",
+        "Good photography and film can convey the character of a destination and help customers picture their visit. Clear information and an intuitive booking journey make the decision easier.",
+        "For businesses operating across multiple destinations, the digital experience should make each location easy to discover while retaining a recognisable brand."
       ]
     },
     {
-      "heading": "The physical space has to keep the promise",
+      "heading": "Bringing the brand to life",
       "paragraphs": [
         "Once someone arrives, everything they've been shown should feel recognisable. A family attraction promising discovery needs interesting things to discover. A venue selling a sociable night out needs spaces where groups actually enjoy being together.",
         "That doesn't mean covering every surface in the logo. It means paying attention to atmosphere, wayfinding, the people delivering the experience and the moments people will remember."
       ]
     },
     {
-      "heading": "And there ought to be a next chapter",
+      "heading": "Beyond the visit",
       "paragraphs": [
-        "For Draughts, the opportunity was sitting in a customer database of 18,000 records that had gone quiet. We sorted out deliverability, organised the audience and developed a set of reactivation journeys, supported by social and in-venue activity.",
-        "The first three email flows generated £14,125 in attributed revenue. That's what happens when the business uses what it knows about its visitors to give them a timely reason to return.",
-        "There's no magic trick here. If you've earned somebody's attention and they've enjoyed the visit, it's worth staying in touch with something they'd actually like to hear about."
+        "A customer who has enjoyed a visit is a valuable audience in their own right. Understanding what they booked, who they came with and how often they visit creates opportunities for far more relevant communication.",
+        "A thoughtfully timed invitation, a new experience or a seasonal event can turn an occasional visitor into a regular. Equally, knowing when to stay quiet matters.",
+        "Creative campaigns and a well-managed customer database can build a relationship that benefits both the visitor and the business."
       ],
       "media": {
         "src": "/images/work/draughts/reactivation-clean-desktop.png",
         "alt": "Draughts customer reactivation email campaign",
-        "caption": "Draughts: creative and CRM designed around getting previous customers back through the door.",
+        "caption": "Creative CRM designed to reconnect with previous customers.",
         "href": "/work/draughts"
       }
     },

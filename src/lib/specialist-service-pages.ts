@@ -31,8 +31,8 @@ export const wayfindingPage: ServicePageData = {
     },
   ],
   argument: {
-    label: "The guest journey",
-    title: "The right sign at the right moment.",
+    label: "Guest journey",
+    title: "Wayfinding with character.",
     paragraphs: [
       "Guests make quick decisions at the entrance, at the bar and between activities. Where do we check in? Which way is our lane? Can we get food here? We work out what people need to know, where they’ll look for it and what will make it easy to understand.",
       "The same system can carry the personality of the place. A big welcome, a line that makes people laugh or a graphic that rewards a closer look all give guests something to remember.",
@@ -100,13 +100,13 @@ export const crmPage: ServicePageData = {
   standfirst: "CRM strategy and creative email campaigns that build demand for your destination across the full customer lifecycle, from attracting first-time visitors to building loyalty and winning back lapsed guests.",
   actions: [
     { className: "service-module__T4otXW__primaryAction", href: "#project-enquiry", label: "Discuss your CRM" },
-    { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "See our work for Draughts" },
+    { className: "service-module__T4otXW__secondaryAction", href: "/work/draughts/", label: "View CRM case study" },
   ],
   heroImage: {
     src: "/images/work/draughts/draughts-lead.jpg",
     alt: "Smith & Devil’s email campaign designs for Draughts",
   },
-  proofLine: "Draughts attributed £14,125 in revenue to the first three email flows.",
+  proofLine: "",
   featuredProjects: [
     {
       title: "Draughts",

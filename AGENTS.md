@@ -7,3 +7,8 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Smith & Devil editorial rules
+
+- General agency, service, expertise and Thinking copy must communicate our creative perspective, sector expertise and the value to prospective clients. Do not name individual clients or projects in the narrative. Keep names and project-specific results in clearly identified case studies, portfolios, related-work sections or client-focused announcements. Factual image alt text is exempt.
+- Avoid formulaic headlines beginning with “The”. Write concise, natural editorial headlines with a distinctive human creative-agency voice. Avoid generic or contrived statements, repetitive structures and AI-sounding copy.
