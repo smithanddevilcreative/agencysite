@@ -38,7 +38,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "title": "Value Proposition & Brand Strategy | Smith & Devil",
     "description": "Value proposition, brand and launch strategy for immersive experiences, themed attractions, competitive socialising, premium bowling, family entertainment, golf concepts and entertainment technology.",
     "kicker": "Value Proposition & Brand Strategy",
-    "heroTitle": "Define your proposition, understand your market and plan for growth.",
+    "heroTitle": "Value proposition, brand and launch strategy for the experience economy.",
     "standfirst": "Research, positioning, brand and launch strategy for the experience economy. Build a clear value proposition and a compelling investment story.",
     "actions": [
       {
@@ -59,7 +59,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "Research, value proposition, positioning, brand, investment narrative and launch strategy.",
     "argument": {
       "label": "Start with the proposition",
-      "title": "Be clear about what makes your concept valuable.",
+      "title": "Why will customers choose your concept?",
       "paragraphs": [
         "We research your audience, market and competition to define what makes your concept valuable and why people should choose it.",
         "Your value proposition guides decisions about your product, brand and launch. It also gives investors a clear account of your audience and commercial opportunity."
@@ -67,7 +67,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "comparison": {
       "label": "Your project",
-      "title": "What are you developing?",
+      "title": "Strategy for different entertainment formats",
       "intro": "We work with founders, operators, developers, technology businesses and IP owners across the experience economy.",
       "items": [
         {
@@ -99,7 +99,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "What we develop",
-      "title": "A commercial plan that creative teams can deliver.",
+      "title": "Audience research, positioning, investment and launch strategy.",
       "items": [
         {
           "number": "01",
@@ -135,7 +135,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Our approach",
-      "title": "From uncertainty to a route to market.",
+      "title": "Test the opportunity before committing to launch.",
       "items": [
         {
           "number": "1",
@@ -159,7 +159,7 @@ export const servicePages: Record<string, ServicePageData> = {
         },
         {
           "number": "5",
-          "title": "Deliver what matters",
+          "title": "Brand, marketing and experience design",
           "body": "Bring in our branding, campaign, digital and experience-design capabilities, or collaborate with the client's existing teams."
         }
       ]
@@ -170,7 +170,7 @@ export const servicePages: Record<string, ServicePageData> = {
         "alt": "Humbug 2026 Holy Grail of Christmas Parties billboard campaign in London"
       },
       "label": "Proof from real projects",
-      "title": "From concept development to live audiences.",
+      "title": "Strategy for new attractions and entertainment concepts.",
       "paragraphs": [
         "Humbug demonstrates our work on a ticketed experience: positioning, brand and campaigns developed to sell a distinctive live Christmas production.",
         "Fortune Favours is an example of upstream proposition and brand development for a proposed multi-location entertainment concept. It did not launch, so we present it as concept work rather than evidence of ticket sales or commercial performance.",
@@ -188,7 +188,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "When to bring us in",
-      "title": "Bring us in while decisions are still being made.",
+      "title": "Shape the proposition before committing to design or investment.",
       "items": [
         "You have a new experience, technology or attraction but need a clearer value proposition.",
         "An architect is designing around a brief that has no proposition.",
@@ -201,7 +201,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions we hear",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Can you help before we have funding?",
@@ -231,7 +231,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "enquiry": {
       "label": "Talk to us",
-      "title": "What are you developing?",
+      "title": "Discuss your concept",
       "intro": "Tell us about the experience, attraction, technology or concept. We can help define the value proposition, strengthen the investment story and plan the brand and launch."
     }
   },
@@ -261,7 +261,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "",
     "argument": {
       "label": "Why it matters",
-      "title": "A brand people can believe in — and a business can use.",
+      "title": "Make your brand easier to choose and recognise.",
       "paragraphs": [
         "A strong brand makes choices easier. It gives customers a reason to choose you, gives teams a clear way to represent the business and gives every new product, place or campaign somewhere to belong.",
         "We find the idea that can hold all of that together. Then we build the strategy, language and identity around it, with enough character to be remembered and enough discipline to keep working as the business grows."
@@ -269,7 +269,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "Capabilities",
-      "title": "What we can help you define.",
+      "title": "Positioning, naming, identity and brand rollout.",
       "items": [
         {
           "number": "01",
@@ -310,7 +310,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Process",
-      "title": "How we build a brand.",
+      "title": "Build the identity around the market opportunity.",
       "items": [
         {
           "number": "1",
@@ -340,7 +340,7 @@ export const servicePages: Record<string, ServicePageData> = {
         "alt": "T2 Design Solutions identity in use"
       },
       "label": "Relevant proof",
-      "title": "An identity designed to go anywhere.",
+      "title": "A new identity for an internationally ambitious creative business.",
       "paragraphs": [
         "T2 Design Solutions had grown from a local 3D visualisation studio into a creative technology business with international clients. Its brand still told the smaller story.",
         "We positioned T2 around infinite creative possibility and created a living identity powered by the studio's own 3D capabilities. Since the 2022 rebrand, T2 has expanded to London and Manama, Bahrain, worked on global destinations and built a client roster of more than 45 major brands."
@@ -357,7 +357,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "A useful time to talk",
-      "title": "When to bring us in.",
+      "title": "New brands, rebrands and growing portfolios.",
       "items": [
         "A new concept needs a complete brand.",
         "The business has grown beyond its original identity.",
@@ -369,7 +369,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Do you work on new brands and rebrands?",
@@ -399,7 +399,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "enquiry": {
       "label": "Start a conversation",
-      "title": "Talk through your brand plans.",
+      "title": "Discuss your brand",
       "intro": "Tell us what you’re launching or changing. We’ll discuss your audience, the scope of support you need and whether we’re the right fit. You don’t need a finished brief."
     },
     "heroMedia": {
@@ -475,7 +475,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "Capabilities",
-      "title": "What we can help you create.",
+      "title": "Creative campaigns, advertising, content and CRM.",
       "items": [
         {
           "number": "01",
@@ -506,7 +506,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Process",
-      "title": "How we create a campaign.",
+      "title": "Connect your advertising to the customer journey.",
       "items": [
         {
           "number": "1",
@@ -536,7 +536,7 @@ export const servicePages: Record<string, ServicePageData> = {
         "alt": "Humbug Christmas campaign artwork"
       },
       "label": "Relevant proof",
-      "title": "Selling Christmas at speed.",
+      "title": "12,000 tickets sold with a new Christmas experience.",
       "paragraphs": [
         "Humbug needed to establish a completely new London Christmas experience and sell a large volume of tickets quickly.",
         "We positioned it as Santa's Christmas Dive Bar, placed a rock-and-roll Santa at the centre of the story and built a launch campaign across OOH, performance creative, organic social, CRM and the website. The brand sold 12,000 tickets and filled 90% of key dates within one week of going on sale."
@@ -549,7 +549,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "A useful time to talk",
-      "title": "When to bring us in.",
+      "title": "Launches, ticket sales and ongoing customer campaigns.",
       "items": [
         "A new venue, product or event needs a launch idea.",
         "The marketing calendar feels busy but disconnected.",
@@ -561,7 +561,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Can you work with our existing brand?",
@@ -650,7 +650,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "",
     "argument": {
       "label": "Why it matters",
-      "title": "Your website has a commercial job.",
+      "title": "Answer the questions that stand between interest and a booking.",
       "paragraphs": [
         "For an experience business, the website is part storefront, part sales assistant and part customer service team. It may need to explain an unfamiliar concept, organise several venues, connect to booking or ticketing and answer the questions that stop people committing.",
         "We start with that job. Then we bring the content, customer journey, brand and technology together around it. The result should be easy to understand, enjoyable to use and straightforward for your team to keep current."
@@ -658,7 +658,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "Capabilities",
-      "title": "What we can help you create.",
+      "title": "Web design, booking integrations and search visibility.",
       "items": [
         {
           "number": "01",
@@ -714,7 +714,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Process",
-      "title": "How we build a website.",
+      "title": "Plan the customer journey before designing the site.",
       "items": [
         {
           "number": "1",
@@ -744,7 +744,7 @@ export const servicePages: Record<string, ServicePageData> = {
         "alt": "More Concierge website and digital proposition"
       },
       "label": "Relevant proof",
-      "title": "Make a complicated offer easy to choose.",
+      "title": "A clearer digital proposition for a new employee benefit.",
       "paragraphs": [
         "More Concierge had a valuable service, but the category language made it difficult for decision-makers to understand why it mattered.",
         "We reframed the proposition around the commercial value of giving top talent their time back, then carried that clarity through the messaging, UX and website. The result was a digital journey built to move people from curiosity to understanding — and from understanding to enquiry."
@@ -761,7 +761,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "A useful time to talk",
-      "title": "When to bring us in.",
+      "title": "New websites, redesigns and better booking journeys.",
       "items": [
         "The current website no longer reflects the business.",
         "Customers struggle to understand or compare the offer.",
@@ -774,7 +774,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Do you design and build websites?",
@@ -804,7 +804,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "enquiry": {
       "label": "Start a conversation",
-      "title": "Make the next step easier.",
+      "title": "Discuss your website",
       "intro": "Tell us where the current website loses people, or what the new one needs to make possible."
     }
   },
@@ -843,7 +843,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "",
     "argument": {
       "label": "Why it matters",
-      "title": "Space, atmosphere and experience.",
+      "title": "Give your brand a physical presence.",
       "paragraphs": [
         "People feel the difference when a place has been properly considered. The atmosphere draws them in. The details reward their attention. Everything feels like it belongs.",
         "We give your brand a physical presence, with interiors, graphics and experiences that make the place your own. Somewhere customers want to spend their time, and their money."
@@ -851,7 +851,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "Capabilities",
-      "title": "What we can help you design.",
+      "title": "Venue concepts, interiors, graphics and guest experiences.",
       "items": [
         {
           "number": "01",
@@ -902,7 +902,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Process",
-      "title": "How we shape a place.",
+      "title": "Design around how guests move, play and spend.",
       "items": [
         {
           "number": "1",
@@ -948,7 +948,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "A useful time to talk",
-      "title": "When to bring us in.",
+      "title": "New venues, refurbishments and multi-site rollouts.",
       "items": [
         "A new venue needs a clear concept and customer experience.",
         "A brand needs translating into a real place.",
@@ -960,7 +960,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Do you replace the architect or technical interior designer?",
@@ -990,7 +990,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "enquiry": {
       "label": "Start a conversation",
-      "title": "What should happen when people walk through the door?",
+      "title": "Discuss your venue",
       "intro": "Tell us what you’re making, where you’ve got to and what still needs figuring out."
     },
     "featuredProjects": [
@@ -1049,7 +1049,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "",
     "argument": {
       "label": "Why the design matters",
-      "title": "A better course. A richer experience.",
+      "title": "Design a course that adds to the whole venue experience.",
       "paragraphs": [
         "A great mini golf course gives people plenty to talk about before, during and after a game.",
         "The holes are fun to play. The environments invite photographs. The design adds character to the whole venue.",
@@ -1078,7 +1078,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "What we do",
-      "title": "From idea to install.",
+      "title": "Course design, theming, fabrication and installation.",
       "items": [
         {
           "number": "01",
@@ -1104,7 +1104,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Our process",
-      "title": "How we work",
+      "title": "Build around the audience, site and operating model.",
       "items": [
         {
           "number": "1",
@@ -1151,7 +1151,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "When to bring us in",
-      "title": "Planning a mini golf project?",
+      "title": "New courses, refurbishments and multi-site projects.",
       "items": [
         "You're developing a new mini golf venue or adding a course to an existing business.",
         "Your mini golf needs to work alongside food, drink and other attractions.",
@@ -1161,7 +1161,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "Do you design and build mini golf courses?",
@@ -1233,7 +1233,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "title": "Themed Experience Design Agency | Smith & Devil",
     "description": "Themed experience, attraction and competitive socialising design, including concepts, stories, characters, play and customer journeys.",
     "kicker": "Themed Experiences",
-    "heroTitle": "Build a world worth stepping into.",
+    "heroTitle": "Original themed attractions and interactive experiences.",
     "standfirst": "We create original worlds, stories and play experiences that give people more to feel, talk about and come back for.",
     "actions": [
       {
@@ -1254,7 +1254,7 @@ export const servicePages: Record<string, ServicePageData> = {
     "proofLine": "",
     "argument": {
       "label": "Why it matters",
-      "title": "Give people more reasons to visit—and return.",
+      "title": "Story and play can make a familiar activity distinctive.",
       "paragraphs": [
         "The strongest leisure concepts have a clear reason to exist beyond the activity. The story shapes what people expect, how they play, what they remember and why the experience could only belong to that brand.",
         "We build that world around the audience and commercial model. The result may include a proposition, narrative, characters, visual identity, activity design and spatial experience. Every part should support the same customer promise and remain practical to operate."
@@ -1262,7 +1262,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "capabilities": {
       "label": "Capabilities",
-      "title": "What we can help you create.",
+      "title": "Original stories, characters, environments and play design.",
       "items": [
         {
           "number": "01",
@@ -1318,7 +1318,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "process": {
       "label": "Process",
-      "title": "How we build an experience.",
+      "title": "Develop the theme around the audience, play and operations.",
       "items": [
         {
           "number": "1",
@@ -1348,7 +1348,7 @@ export const servicePages: Record<string, ServicePageData> = {
         "alt": "Mighty Adventures character and story world"
       },
       "label": "Relevant proof",
-      "title": "A family experience with real teeth.",
+      "title": "A dinosaur adventure that grew to three venues in two years.",
       "paragraphs": [
         "Mighty Adventures began as a dinosaur-themed outdoor mini golf concept. We turned it into a mission-led family world built around laughing, learning and sharing through play.",
         "We created a cast of dinosaur characters, stories about kindness and bravery, take-home books, Horrible Histories-style course content and curriculum-linked activity packs for schools. The concept expanded to three venues in two years."
@@ -1365,7 +1365,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "fit": {
       "label": "A useful time to talk",
-      "title": "When to bring us in.",
+      "title": "New attractions, themed concepts and multi-site expansion.",
       "items": [
         "An activity needs a stronger reason for customers to choose it.",
         "A new attraction needs a complete concept and identity.",
@@ -1378,7 +1378,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "faq": {
       "label": "Questions clients ask",
-      "title": "Useful answers before we talk.",
+      "title": "FAQs",
       "items": [
         {
           "question": "What counts as a themed experience?",
@@ -1408,7 +1408,7 @@ export const servicePages: Record<string, ServicePageData> = {
     },
     "enquiry": {
       "label": "Start a conversation",
-      "title": "Create something people want to enter.",
+      "title": "Discuss your themed experience",
       "intro": "Bring us the activity, the site, the audience or simply the ambition. We will help find the world that can hold it all together."
     }
   }

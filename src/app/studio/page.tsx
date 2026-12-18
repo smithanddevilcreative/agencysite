@@ -54,17 +54,17 @@ function Word({ children, i, emphasis = false, freeMask = false }: { children: R
 const pillars = [
   {
     variant: "AboutHeadline-module__V-PVZq__kick",
-    heading: <><Word i={0}>Feel </Word><Word i={1} emphasis freeMask>good </Word><Word i={2}>factor</Word></>,
+    heading: <><Word i={0}>Enjoy </Word><Word i={1} emphasis freeMask>working </Word><Word i={2}>together</Word></>,
     body: "When you partner with us, we want you to enjoy the ride, love the outcomes and want to go again. Fun, collaborative & effective. That’s win-win and one more win for luck.",
   },
   {
     variant: "AboutHeadline-module__V-PVZq__amp",
-    heading: <><Word i={0}>Craft </Word><Word i={1} emphasis freeMask>& </Word><Word i={2}>creativity</Word></>,
+    heading: <><Word i={0}>Strategy-led </Word><Word i={1} emphasis freeMask>creativity</Word></>,
     body: "Our work may come from a playful place, but it doesn’t pass the ingenious test unless it’s built on rock solid strategy and delivers the kind of results that get your blood racing.",
   },
   {
     variant: "AboutHeadline-module__V-PVZq__count",
-    heading: <><Word i={0} emphasis freeMask>5 </Word><Word i={1}>star </Word><Word i={2}>customers</Word></>,
+    heading: <><Word i={0}>Customers </Word><Word i={1} emphasis freeMask>become </Word><Word i={2}>advocates</Word></>,
     body: "Winning customers is only half the game. The real ROI adds up when you turn first-time customers into 5* review posting, newsletter clicking, advocates who just can’t imagine life without you.",
   },
   {
@@ -75,10 +75,10 @@ const pillars = [
 ] as const;
 
 const ways = [
-  ["Project", "Let’s do a project together", "When we agree fees and deadlines, we stick to them, so you can get on with running your business secure in the knowledge that your new best team is on the job. Great for new websites, venue designs, rebrands and focussed projects with a definable end point."],
-  ["Retainer", "Want us on the team?", "With a retained service agreement you’ll have your very own always on creative department and marketing team, without all those associated pesky overheads. You + us = your business with a secret weapon."],
-  ["Partnership", "Big plans, limited funds?", "Have you got a transformational idea but limited short term funds? With great ambition comes big rewards, but kick-starting the dream can be hard to afford. OK, we can’t work for free, but we’re suckers for a visionary. Let’s talk, maybe we can strike a deal."],
-  ["By the hour", "Dip your toe", "Look before you leap, try before you buy, paddle before you dive. We get it, sometimes you want to test the waters. With an hourly or daily rate, we’ll turn on the magic to show you how big a thing ‘just a small thing’ can really be."],
+  ["Project", "Fixed project fees and deadlines", "When we agree fees and deadlines, we stick to them, so you can get on with running your business secure in the knowledge that your new best team is on the job. Great for new websites, venue designs, rebrands and focussed projects with a definable end point."],
+  ["Retainer", "Your retained creative team", "With a retained service agreement you’ll have your very own always on creative department and marketing team, without all those associated pesky overheads. You + us = your business with a secret weapon."],
+  ["Partnership", "Partnership arrangements", "Have you got a transformational idea but limited short term funds? With great ambition comes big rewards, but kick-starting the dream can be hard to afford. OK, we can’t work for free, but we’re suckers for a visionary. Let’s talk, maybe we can strike a deal."],
+  ["By the hour", "Hourly or daily creative support", "Look before you leap, try before you buy, paddle before you dive. We get it, sometimes you want to test the waters. With an hourly or daily rate, we’ll turn on the magic to show you how big a thing ‘just a small thing’ can really be."],
 ] as const;
 
 export default function StudioPage() {
@@ -122,7 +122,7 @@ export default function StudioPage() {
               <span className={styles.toggle} aria-hidden="true">+</span>
             </summary>
             <div className={styles.content}>
-              <h3 className={styles.introHeading}>Got big plans? Good. We like big plans.</h3>
+              <h3 className={styles.introHeading}>Creative support at every stage of growth.</h3>
               <p className={styles.intro}>From a brilliant idea on the back of a napkin to a business with its sights set on world domination, there’s plenty we can do together.</p>
               <div className={styles.item}>
                 <h3 className={styles.itemTitle}>Right at the beginning</h3>
@@ -159,7 +159,7 @@ export default function StudioPage() {
             <div>
               <div className={c.stackSticky}>
                 <img className={c.mark} aria-hidden="true" alt="" src="/brand/cursor-ampersand.png" />
-                <h2 id="ways" className={c.flexHeading}>Work with us, it’s a flex.</h2>
+                <h2 id="ways" className={c.flexHeading}>Flexible ways to work together.</h2>
                 <p className={c.body}>No rigid systems, no hidden fees, no wasting time. Just really talented people partnered with your business on terms that work for you.</p>
               </div>
             </div>

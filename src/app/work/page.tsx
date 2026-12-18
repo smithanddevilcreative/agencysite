@@ -27,8 +27,7 @@ export default async function WorkPage() {
       <section className={c.hero}>
         <div className={c.inner}>
           <h1 className={c.headline}>
-            Behold the smith like craft & devilish creativity of our ingenious works.
-            But most importantly check out the <em className={c.red}>results</em>.
+            Brand, campaign and experience design. See the <em className={c.red}>results</em>.
           </h1>
         </div>
       </section>

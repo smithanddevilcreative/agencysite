@@ -140,7 +140,7 @@ export default function ServicesPage() {
         <div className={`${c.inner} ${c.twoCol}`}>
           <div className="Reveal-module__U2Tp6W__base">
             <p className={c.sectionLabel}>Connected thinking</p>
-            <h2>Where serious thinking meets playful possibility.</h2>
+            <h2>One creative idea across brand, marketing and venue design.</h2>
           </div>
           <div className={`Reveal-module__U2Tp6W__base ${c.bodyCopy}`}>
             <p>The best customer experiences feel joined up. The proposition, identity, website, space and campaign all tell the same story. Each part makes the others work harder.</p>
@@ -152,7 +152,7 @@ export default function ServicesPage() {
       <section className={c.serviceIndex}>
         <div className={c.inner}>
           <div className={`Reveal-module__U2Tp6W__base ${c.indexHead}`}>
-            <h2>What we do.</h2>
+            <h2>Our creative services</h2>
           </div>
           <div className={c.cards}>
             {services.map((service) => (
@@ -174,7 +174,7 @@ export default function ServicesPage() {
         <div className={`${c.inner} ${c.twoCol}`}>
           <div className="Reveal-module__U2Tp6W__base">
             <p className={c.sectionLabel}>How we work</p>
-            <h2>Big agency craft. <em>Small studio energy.</em></h2>
+            <h2>Direct access to <em>senior creative talent.</em></h2>
           </div>
           <div className={`Reveal-module__U2Tp6W__base ${c.bodyCopy}`}>
             <p>You work with senior people throughout. We bring in trusted specialists when the job needs them, without building unnecessary layers between the idea and the person paying for it.</p>
@@ -188,7 +188,7 @@ export default function ServicesPage() {
         <div className={c.inner}>
           <div className={`Reveal-module__U2Tp6W__base ${c.indexHead}`}>
             <p className={c.sectionLabel}>Selected results</p>
-            <h2>Built for the <em>real world.</em></h2>
+            <h2>Launching venues, selling tickets and <em>growing brands.</em></h2>
             <p className={c.proofIntro}>Our work has sold tickets, launched venues, supported international expansion and helped brands reach new markets.</p>
           </div>
           <div className={c.proofLinks}>
@@ -204,7 +204,7 @@ export default function ServicesPage() {
         <div className={`${c.inner} ${c.twoCol}`}>
           <div className="Reveal-module__U2Tp6W__base">
             <p className={c.sectionLabel}>Start a conversation</p>
-            <h2>Tell us what you are building.</h2>
+            <h2>Discuss your project</h2>
             <p className={c.enquiryIntro}>Bring us a defined project, an early idea or a commercial challenge that needs sharper creative thinking.</p>
           </div>
           <div className="Reveal-module__U2Tp6W__base">

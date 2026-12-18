@@ -32,7 +32,7 @@ export const wayfindingPage: ServicePageData = {
   ],
   argument: {
     label: "Guest journey",
-    title: "Wayfinding with character.",
+    title: "Help guests find their way and discover your brand.",
     paragraphs: [
       "Guests make quick decisions at the entrance, at the bar and between activities. Where do we check in? Which way is our lane? Can we get food here? We work out what people need to know, where they’ll look for it and what will make it easy to understand.",
       "The same system can carry the personality of the place. A big welcome, a line that makes people laugh or a graphic that rewards a closer look all give guests something to remember.",
@@ -40,7 +40,7 @@ export const wayfindingPage: ServicePageData = {
   },
   capabilities: {
     label: "What we design",
-    title: "From the front door to the last round.",
+    title: "Signage for arrival, navigation, play and hospitality.",
     items: [
       { number: "01", title: "Arrival and identification", body: "Make entrances, reception and check-in easy to spot, with a welcome that feels like your venue." },
       { number: "02", title: "Guest routes and information", body: "Map the points where people choose a direction, join a queue or move between activities. Design the signs, maps and directories they need at each point." },
@@ -50,7 +50,7 @@ export const wayfindingPage: ServicePageData = {
   },
   process: {
     label: "Process",
-    title: "How we find the right route.",
+    title: "Plan signs around real guest decisions.",
     items: [
       { number: "1", title: "Walk the visit", body: "Review the site, floor plans and operating needs to understand what guests need to find and where they make decisions." },
       { number: "2", title: "Design the system", body: "Define sign locations, messages and visual hierarchy, then test them against the needs of different guests and the realities of the space." },
@@ -60,7 +60,7 @@ export const wayfindingPage: ServicePageData = {
   caseStudy: {
     image: { src: "/images/work/mighty-adventures/05.webp", alt: "Families reading an outdoor course sign at Mighty Adventures" },
     label: "Mighty Adventures",
-    title: "Something to discover at every turn.",
+    title: "Dinosaur facts turned course signage into part of the attraction.",
     paragraphs: [
       "We made the course signs part of the family attraction. Dinosaur facts and stories gave children something to discover between holes, carrying the brand’s learning-through-play idea into the visit itself.",
     ],
@@ -69,7 +69,7 @@ export const wayfindingPage: ServicePageData = {
   },
   fit: {
     label: "When to bring us in",
-    title: "A new opening, a refit or a confusing corner.",
+    title: "Signage for new venues, refits and multi-site estates.",
     items: [
       "You’re opening a venue and need a signage system that works from day one.",
       "Guests keep asking your team where to go or how things work.",
@@ -78,7 +78,7 @@ export const wayfindingPage: ServicePageData = {
   },
   faq: {
     label: "Common questions",
-    title: "Planning a signage project?",
+    title: "FAQs",
     items: [
       { question: "Can you work with our existing brand and venue?", answer: "Yes. We can review how guests use an existing site and build on your identity, refurbishing individual touchpoints or designing a complete system." },
       { question: "Can you work with our architect or sign maker?", answer: "Yes. We can coordinate creative design and artwork with your architect, fit-out team or fabricator so the signs work in the space and can be made as intended." },
@@ -86,7 +86,7 @@ export const wayfindingPage: ServicePageData = {
   },
   enquiry: {
     label: "Start a conversation",
-    title: "Show us where guests get stuck.",
+    title: "Discuss your signage project",
     intro: "Send us a floor plan, a few photos or a note on what you’re opening. We can work out where signage will make the biggest difference.",
   },
 };
@@ -123,7 +123,7 @@ export const crmPage: ServicePageData = {
   ],
   argument: {
     label: "Our sector experience",
-    title: "Experience in destination marketing",
+    title: "Local regulars and destination visitors need different campaigns",
     paragraphs: [
       "Our work spans brand strategy, experience design and marketing for visitor attractions, competitive socialising and hospitality. That perspective helps us identify what makes a destination worth travelling for and what might draw people back.",
       "The balance between attracting new visitors and encouraging repeat visits depends in part on where people travel from. For operators with several locations, that balance can vary considerably across the estate.",
@@ -131,7 +131,7 @@ export const crmPage: ServicePageData = {
   },
   capabilities: {
     label: "CRM services",
-    title: "Customer lifecycle strategy",
+    title: "Grow revenue throughout the customer lifecycle",
     items: [
       { number: "01", title: "Customer insight & segmentation", body: "The customers who spend the most on a single visit may be quite different from those worth the most over a year. That distinction can change who you invest in attracting and retaining." },
       { number: "02", title: "Pre-visit marketing", body: "The time between booking and arrival is a valuable part of the guest experience. Good creative builds anticipation and helps guests discover what else they’d like to do while they’re with you." },
